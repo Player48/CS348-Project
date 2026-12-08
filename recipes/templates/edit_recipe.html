@@ -1,0 +1,129 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Recipe</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+</head>
+
+<body class="login-body">
+    <h1 class="login-title">Edit Recipe</h1>
+
+    <form method="post" class="login-card create-card">
+        {% csrf_token %}
+
+        {% if error %}
+        <p class="login-error">{{ error }}</p>
+        {% endif %}
+
+        <div class="input-row">
+            <input type="text" name="name" id="id_name" value="{{ recipe.name }}" placeholder="Recipe name" aria-label="Recipe name" required>
+        </div>
+
+        <div class="input-row">
+            <select name="meal_type" id="id_meal_type" aria-label="Meal type" required>
+                {% for value, label in meal_types %}
+                <option value="{{ value }}" {% if value == recipe.meal_type %}selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row">
+            <select name="recipe_type" id="id_recipe_type" aria-label="Recipe type" required>
+                {% for value, label in recipe_types %}
+                <option value="{{ value }}" {% if value == recipe.recipe_type %}selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row">
+            <input type="number" name="cook_time" id="id_cook_time" min="1" value="{{ recipe.cook_time }}" placeholder="Cook time (minutes)" aria-label="Cook time in minutes" required>
+        </div>
+
+        <div class="input-row ingredient-row">
+            <select name="ingredients" id="id_ingredients" multiple placeholder="Search ingredients..." aria-label="Ingredients">
+                {% for food in foods %}
+                <option value="{{ food.id }}" {% if food.id in selected_ids %}selected{% endif %}>{{ food.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div id="amount-rows">
+            {% for e in existing %}
+            <div class="input-row" id="amount-{{ e.food_id }}">
+                <input type="number" name="amount_{{ e.food_id }}" min="0.01" step="any" required value="{{ e.amount|stringformat:"g" }}">
+                <select name="unit_{{ e.food_id }}" required>
+                    {% for value, label in units %}
+                    <option value="{{ value }}" {% if value == e.unit %}selected{% endif %}>{{ label }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            {% endfor %}
+        </div>
+
+        <button type="submit" class="login-button">SAVE CHANGES</button>
+    </form>
+
+    <a href="{% url 'account' %}" class="register-button">BACK TO ACCOUNT</a>
+
+    {{ units|json_script:"unit-data" }}
+
+    <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+    <script>
+        const units = JSON.parse(document.getElementById('unit-data').textContent);
+        const rows = document.getElementById('amount-rows');
+
+        function ensureRow(value) {
+            if (document.getElementById('amount-' + value)) return;
+
+            const optionEl = document.querySelector('#id_ingredients option[value="' + value + '"]');
+            const label = optionEl ? optionEl.textContent : 'Ingredient';
+
+            const row = document.createElement('div');
+            row.className = 'input-row';
+            row.id = 'amount-' + value;
+
+            const amount = document.createElement('input');
+            amount.type = 'number';
+            amount.name = 'amount_' + value;
+            amount.min = '0.01';
+            amount.step = 'any';
+            amount.required = true;
+            amount.placeholder = label + ' amount';
+
+            const unit = document.createElement('select');
+            unit.name = 'unit_' + value;
+            unit.required = true;
+            units.forEach(function (u) {
+                const opt = document.createElement('option');
+                opt.value = u[0];
+                opt.textContent = u[1];
+                unit.appendChild(opt);
+            });
+
+            row.appendChild(amount);
+            row.appendChild(unit);
+            rows.appendChild(row);
+        }
+
+        new TomSelect('#id_ingredients', {
+            plugins: ['remove_button'],
+            maxOptions: null,
+            onItemAdd: function (value) {
+                this.setTextboxValue('');
+                this.refreshOptions();
+                ensureRow(value);
+            },
+            onItemRemove: function (value) {
+                const row = document.getElementById('amount-' + value);
+                if (row) row.remove();
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,1942 @@
+name,meal_type,recipe_type,cook_time
+Carrot Soup,lunch,soup,35
+Creamy Carrot Soup,dinner,soup,40
+Roasted Carrot Soup,dinner,soup,55
+Butternut Squash Soup,lunch,soup,40
+Creamy Butternut Squash Soup,dinner,soup,35
+Roasted Butternut Squash Soup,dinner,soup,55
+Broccoli Soup,lunch,soup,30
+Creamy Broccoli Soup,dinner,soup,50
+Roasted Broccoli Soup,dinner,soup,60
+Cauliflower Soup,lunch,soup,40
+Creamy Cauliflower Soup,dinner,soup,35
+Roasted Cauliflower Soup,dinner,soup,50
+Tomato Soup,lunch,soup,30
+Creamy Tomato Soup,dinner,soup,50
+Roasted Tomato Soup,dinner,soup,55
+Potato Soup,lunch,soup,45
+Creamy Potato Soup,dinner,soup,40
+Roasted Potato Soup,dinner,soup,55
+Sweet Potato Soup,lunch,soup,45
+Creamy Sweet Potato Soup,dinner,soup,40
+Roasted Sweet Potato Soup,dinner,soup,55
+Spinach Soup,lunch,soup,40
+Creamy Spinach Soup,dinner,soup,35
+Roasted Spinach Soup,dinner,soup,65
+Kale Soup,lunch,soup,45
+Creamy Kale Soup,dinner,soup,50
+Roasted Kale Soup,dinner,soup,55
+Zucchini Soup,lunch,soup,35
+Creamy Zucchini Soup,dinner,soup,35
+Roasted Zucchini Soup,dinner,soup,55
+Mushroom Soup,lunch,soup,30
+Creamy Mushroom Soup,dinner,soup,50
+Roasted Mushroom Soup,dinner,soup,50
+Leek Soup,lunch,soup,40
+Creamy Leek Soup,dinner,soup,50
+Roasted Leek Soup,dinner,soup,55
+Asparagus Soup,lunch,soup,45
+Creamy Asparagus Soup,dinner,soup,35
+Roasted Asparagus Soup,dinner,soup,55
+Celeriac Soup,lunch,soup,30
+Creamy Celeriac Soup,dinner,soup,35
+Roasted Celeriac Soup,dinner,soup,65
+Parsnip Soup,lunch,soup,30
+Creamy Parsnip Soup,dinner,soup,45
+Roasted Parsnip Soup,dinner,soup,50
+Beet Soup,lunch,soup,45
+Creamy Beet Soup,dinner,soup,50
+Roasted Beet Soup,dinner,soup,50
+Turnip Soup,lunch,soup,45
+Creamy Turnip Soup,dinner,soup,45
+Roasted Turnip Soup,dinner,soup,65
+Pumpkin Soup,lunch,soup,45
+Creamy Pumpkin Soup,dinner,soup,40
+Roasted Pumpkin Soup,dinner,soup,55
+Pea Soup,lunch,soup,35
+Creamy Pea Soup,dinner,soup,50
+Roasted Pea Soup,dinner,soup,50
+Corn Soup,lunch,soup,30
+Creamy Corn Soup,dinner,soup,40
+Roasted Corn Soup,dinner,soup,55
+Yellow Squash Soup,lunch,soup,40
+Creamy Yellow Squash Soup,dinner,soup,35
+Roasted Yellow Squash Soup,dinner,soup,65
+Fennel Bulb Soup,lunch,soup,45
+Creamy Fennel Bulb Soup,dinner,soup,40
+Roasted Fennel Bulb Soup,dinner,soup,60
+Green Cabbage Soup,lunch,soup,35
+Creamy Green Cabbage Soup,dinner,soup,40
+Roasted Green Cabbage Soup,dinner,soup,60
+Eggplant Soup,lunch,soup,35
+Creamy Eggplant Soup,dinner,soup,40
+Roasted Eggplant Soup,dinner,soup,55
+Acorn Squash Soup,lunch,soup,30
+Creamy Acorn Squash Soup,dinner,soup,50
+Roasted Acorn Squash Soup,dinner,soup,50
+Swiss Chard Soup,lunch,soup,30
+Creamy Swiss Chard Soup,dinner,soup,40
+Roasted Swiss Chard Soup,dinner,soup,55
+Black Bean Soup,dinner,soup,90
+Spicy Black Bean Soup,dinner,soup,85
+Smoky Black Bean and Ham Soup,dinner,soup,80
+Coconut Curry Black Bean Soup,dinner,soup,75
+Kidney Bean Soup,dinner,soup,60
+Spicy Kidney Bean Soup,dinner,soup,80
+Smoky Kidney Bean and Ham Soup,dinner,soup,70
+Coconut Curry Kidney Bean Soup,dinner,soup,70
+Pinto Bean Soup,dinner,soup,80
+Spicy Pinto Bean Soup,dinner,soup,90
+Smoky Pinto Bean and Ham Soup,dinner,soup,110
+Coconut Curry Pinto Bean Soup,dinner,soup,70
+Cannellini Bean Soup,dinner,soup,70
+Spicy Cannellini Bean Soup,dinner,soup,65
+Smoky Cannellini Bean and Ham Soup,dinner,soup,90
+Coconut Curry Cannellini Bean Soup,dinner,soup,75
+Chickpea Soup,dinner,soup,60
+Spicy Chickpea Soup,dinner,soup,75
+Smoky Chickpea and Ham Soup,dinner,soup,80
+Coconut Curry Chickpea Soup,dinner,soup,70
+Red Lentil Soup,dinner,soup,45
+Spicy Red Lentil Soup,dinner,soup,40
+Smoky Red Lentil and Ham Soup,dinner,soup,50
+Coconut Curry Red Lentil Soup,dinner,soup,50
+Green Lentil Soup,dinner,soup,40
+Spicy Green Lentil Soup,dinner,soup,50
+Smoky Green Lentil and Ham Soup,dinner,soup,65
+Coconut Curry Green Lentil Soup,dinner,soup,50
+Brown Lentil Soup,dinner,soup,45
+Spicy Brown Lentil Soup,dinner,soup,45
+Smoky Brown Lentil and Ham Soup,dinner,soup,60
+Coconut Curry Brown Lentil Soup,dinner,soup,45
+Split Pea Soup,dinner,soup,80
+Spicy Split Pea Soup,dinner,soup,75
+Smoky Split Pea and Ham Soup,dinner,soup,70
+Coconut Curry Split Pea Soup,dinner,soup,85
+Navy Bean Soup,dinner,soup,65
+Spicy Navy Bean Soup,dinner,soup,60
+Smoky Navy Bean and Ham Soup,dinner,soup,95
+Coconut Curry Navy Bean Soup,dinner,soup,85
+White Bean Soup,dinner,soup,85
+Spicy White Bean Soup,dinner,soup,90
+Smoky White Bean and Ham Soup,dinner,soup,105
+Coconut Curry White Bean Soup,dinner,soup,75
+Black Eyed Pea Soup,dinner,soup,60
+Spicy Black Eyed Pea Soup,dinner,soup,90
+Smoky Black Eyed Pea and Ham Soup,dinner,soup,95
+Coconut Curry Black Eyed Pea Soup,dinner,soup,65
+Lima Bean Soup,dinner,soup,85
+Spicy Lima Bean Soup,dinner,soup,75
+Smoky Lima Bean and Ham Soup,dinner,soup,95
+Coconut Curry Lima Bean Soup,dinner,soup,75
+Chicken and Macaroni Soup,dinner,soup,40
+Chicken and Brown Rice Soup,dinner,soup,45
+Chicken and Gnocchi Soup,dinner,soup,50
+Chicken and Orzo Soup,dinner,soup,50
+Chicken and Quinoa Soup,dinner,soup,45
+Chicken Thigh and Orzo Soup,dinner,soup,40
+Chicken Thigh and Brown Rice Soup,dinner,soup,45
+Chicken Thigh and Noodle Soup,dinner,soup,40
+Chicken Thigh and Potato Soup,dinner,soup,40
+Chicken Thigh and Macaroni Soup,dinner,soup,50
+Turkey and Barley Soup,dinner,soup,50
+Turkey and Penne Soup,dinner,soup,45
+Turkey and Noodle Soup,dinner,soup,35
+Turkey and Rice Soup,dinner,soup,50
+Turkey and Couscous Soup,dinner,soup,35
+Sausage and Potato Soup,dinner,soup,50
+Sausage and Macaroni Soup,dinner,soup,35
+Sausage and Brown Rice Soup,dinner,soup,45
+Sausage and Quinoa Soup,dinner,soup,50
+Sausage and Barley Soup,dinner,soup,40
+Beef and Farro Soup,dinner,soup,50
+Beef and Rice Soup,dinner,soup,45
+Beef and Barley Soup,dinner,soup,35
+Beef and Penne Soup,dinner,soup,50
+Beef and Orzo Soup,dinner,soup,45
+Beef and Macaroni Soup,dinner,soup,45
+Beef and Quinoa Soup,dinner,soup,40
+Beef and Couscous Soup,dinner,soup,40
+Ham and Quinoa Soup,dinner,soup,45
+Ham and Gnocchi Soup,dinner,soup,40
+Ham and Brown Rice Soup,dinner,soup,40
+Ham and Orzo Soup,dinner,soup,50
+Ham and Rice Soup,dinner,soup,40
+Kielbasa and Farro Soup,dinner,soup,35
+Kielbasa and Brown Rice Soup,dinner,soup,40
+Kielbasa and Rice Soup,dinner,soup,50
+Kielbasa and Couscous Soup,dinner,soup,40
+Kielbasa and Noodle Soup,dinner,soup,40
+Shrimp and Corn Chowder,dinner,soup,50
+Shrimp and Potato Chowder,dinner,soup,40
+Crab and Corn Chowder,dinner,soup,45
+Crab and Potato Chowder,dinner,soup,35
+Clams and Corn Chowder,dinner,soup,50
+Clams and Potato Chowder,dinner,soup,45
+Haddock and Corn Chowder,dinner,soup,35
+Haddock and Potato Chowder,dinner,soup,40
+Salmon and Corn Chowder,dinner,soup,50
+Salmon and Potato Chowder,dinner,soup,50
+Cod and Corn Chowder,dinner,soup,50
+Cod and Potato Chowder,dinner,soup,45
+Scallops and Corn Chowder,dinner,soup,50
+Scallops and Potato Chowder,dinner,soup,50
+Lobster and Corn Chowder,dinner,soup,35
+Lobster and Potato Chowder,dinner,soup,45
+Beef and Root Vegetable Stew,dinner,stew,170
+Beef and Mushroom Stew,dinner,stew,165
+Beef and White Bean Stew,dinner,stew,170
+Beef and Tomato and Pepper Stew,dinner,stew,140
+Red Wine Beef Stew,dinner,stew,160
+Beef and Potato Stew,dinner,stew,170
+Beef and Chickpea Stew,dinner,stew,135
+Beef and Sweet Potato Stew,dinner,stew,160
+Lamb and Root Vegetable Stew,dinner,stew,125
+Lamb and Mushroom Stew,dinner,stew,125
+Lamb and White Bean Stew,dinner,stew,120
+Lamb and Tomato and Pepper Stew,dinner,stew,160
+Red Wine Lamb Stew,dinner,stew,135
+Lamb and Potato Stew,dinner,stew,150
+Lamb and Chickpea Stew,dinner,stew,135
+Lamb and Sweet Potato Stew,dinner,stew,130
+Pork and Root Vegetable Stew,dinner,stew,160
+Pork and Mushroom Stew,dinner,stew,145
+Pork and White Bean Stew,dinner,stew,140
+Pork and Tomato and Pepper Stew,dinner,stew,170
+Red Wine Pork Stew,dinner,stew,135
+Pork and Potato Stew,dinner,stew,165
+Pork and Chickpea Stew,dinner,stew,175
+Pork and Sweet Potato Stew,dinner,stew,170
+Chicken Thigh and Root Vegetable Stew,dinner,stew,75
+Chicken Thigh and Mushroom Stew,dinner,stew,70
+Chicken Thigh and White Bean Stew,dinner,stew,70
+Chicken Thigh and Tomato and Pepper Stew,dinner,stew,70
+Red Wine Chicken Thigh Stew,dinner,stew,65
+Chicken Thigh and Potato Stew,dinner,stew,60
+Chicken Thigh and Chickpea Stew,dinner,stew,75
+Chicken Thigh and Sweet Potato Stew,dinner,stew,60
+Goat and Root Vegetable Stew,dinner,stew,160
+Goat and Mushroom Stew,dinner,stew,125
+Goat and White Bean Stew,dinner,stew,150
+Goat and Tomato and Pepper Stew,dinner,stew,155
+Red Wine Goat Stew,dinner,stew,120
+Goat and Potato Stew,dinner,stew,140
+Goat and Chickpea Stew,dinner,stew,125
+Goat and Sweet Potato Stew,dinner,stew,150
+Short Rib and Root Vegetable Stew,dinner,stew,180
+Short Rib and Mushroom Stew,dinner,stew,165
+Short Rib and White Bean Stew,dinner,stew,150
+Short Rib and Tomato and Pepper Stew,dinner,stew,150
+Red Wine Short Rib Stew,dinner,stew,165
+Short Rib and Potato Stew,dinner,stew,150
+Short Rib and Chickpea Stew,dinner,stew,170
+Short Rib and Sweet Potato Stew,dinner,stew,175
+Beef Chuck and Root Vegetable Stew,dinner,stew,145
+Beef Chuck and Mushroom Stew,dinner,stew,180
+Beef Chuck and White Bean Stew,dinner,stew,165
+Beef Chuck and Tomato and Pepper Stew,dinner,stew,140
+Red Wine Beef Chuck Stew,dinner,stew,120
+Beef Chuck and Potato Stew,dinner,stew,125
+Beef Chuck and Chickpea Stew,dinner,stew,150
+Beef Chuck and Sweet Potato Stew,dinner,stew,135
+Chickpea and Spinach Stew,dinner,stew,60
+Red Lentil and Sweet Potato Stew,dinner,stew,55
+Black Bean and Butternut Squash Stew,dinner,stew,45
+Kidney Bean and Red Pepper Stew,dinner,stew,55
+Green Lentil and Carrot Stew,dinner,stew,55
+Cannellini Bean and Kale Stew,dinner,stew,50
+Chickpea and Eggplant Stew,dinner,stew,60
+Brown Lentil and Mushroom Stew,dinner,stew,55
+Pinto Bean and Corn Stew,dinner,stew,55
+Black Eyed Pea and Collard Greens Stew,dinner,stew,50
+White Bean and Swiss Chard Stew,dinner,stew,60
+Chickpea and Cauliflower Stew,dinner,stew,55
+Tomato Fennel Cod Stew,dinner,stew,45
+Tomato Fennel Halibut Stew,dinner,stew,35
+Tomato Fennel Mussels Stew,dinner,stew,45
+Tomato Fennel Shrimp Stew,dinner,stew,40
+Tomato Fennel Salmon Stew,dinner,stew,45
+Tomato Fennel Clams Stew,dinner,stew,35
+Tomato Fennel Haddock Stew,dinner,stew,40
+Romaine Salad with Grilled Chicken,dinner,salad,15
+Romaine Salad with Shrimp,dinner,salad,20
+Romaine Salad with Salmon,dinner,salad,20
+Romaine Salad with Egg,lunch,salad,10
+Romaine Salad with Chickpeas,lunch,salad,20
+Romaine Salad with Feta,lunch,salad,20
+Romaine Salad with Tuna,lunch,salad,10
+Romaine Salad with Bacon,lunch,salad,10
+Romaine Salad with Goat Cheese,lunch,salad,15
+Romaine Salad with Steak,dinner,salad,15
+Romaine Salad with Avocado,lunch,salad,15
+Romaine Salad with Quinoa,lunch,salad,15
+Spinach Salad with Grilled Chicken,dinner,salad,20
+Spinach Salad with Shrimp,dinner,salad,20
+Spinach Salad with Salmon,dinner,salad,15
+Spinach Salad with Egg,lunch,salad,10
+Spinach Salad with Chickpeas,lunch,salad,15
+Spinach Salad with Feta,lunch,salad,15
+Spinach Salad with Tuna,lunch,salad,15
+Spinach Salad with Bacon,lunch,salad,20
+Spinach Salad with Goat Cheese,lunch,salad,20
+Spinach Salad with Steak,dinner,salad,10
+Spinach Salad with Avocado,lunch,salad,20
+Spinach Salad with Quinoa,lunch,salad,15
+Arugula Salad with Grilled Chicken,dinner,salad,20
+Arugula Salad with Shrimp,dinner,salad,15
+Arugula Salad with Salmon,dinner,salad,10
+Arugula Salad with Egg,lunch,salad,20
+Arugula Salad with Chickpeas,lunch,salad,15
+Arugula Salad with Feta,lunch,salad,10
+Arugula Salad with Tuna,lunch,salad,10
+Arugula Salad with Bacon,lunch,salad,20
+Arugula Salad with Goat Cheese,lunch,salad,20
+Arugula Salad with Steak,dinner,salad,15
+Arugula Salad with Avocado,lunch,salad,10
+Arugula Salad with Quinoa,lunch,salad,20
+Spring Mix Salad with Grilled Chicken,dinner,salad,10
+Spring Mix Salad with Shrimp,dinner,salad,20
+Spring Mix Salad with Salmon,dinner,salad,20
+Spring Mix Salad with Egg,lunch,salad,10
+Spring Mix Salad with Chickpeas,lunch,salad,20
+Spring Mix Salad with Feta,lunch,salad,15
+Spring Mix Salad with Tuna,lunch,salad,10
+Spring Mix Salad with Bacon,lunch,salad,20
+Spring Mix Salad with Goat Cheese,lunch,salad,10
+Spring Mix Salad with Steak,dinner,salad,10
+Spring Mix Salad with Avocado,lunch,salad,10
+Spring Mix Salad with Quinoa,lunch,salad,20
+Butter Lettuce Salad with Grilled Chicken,dinner,salad,15
+Butter Lettuce Salad with Shrimp,dinner,salad,10
+Butter Lettuce Salad with Salmon,dinner,salad,20
+Butter Lettuce Salad with Egg,lunch,salad,10
+Butter Lettuce Salad with Chickpeas,lunch,salad,10
+Butter Lettuce Salad with Feta,lunch,salad,10
+Butter Lettuce Salad with Tuna,lunch,salad,20
+Butter Lettuce Salad with Bacon,lunch,salad,15
+Butter Lettuce Salad with Goat Cheese,lunch,salad,10
+Butter Lettuce Salad with Steak,dinner,salad,15
+Butter Lettuce Salad with Avocado,lunch,salad,15
+Butter Lettuce Salad with Quinoa,lunch,salad,10
+Kale Salad with Grilled Chicken,dinner,salad,10
+Kale Salad with Shrimp,dinner,salad,15
+Kale Salad with Salmon,dinner,salad,10
+Kale Salad with Egg,lunch,salad,10
+Kale Salad with Chickpeas,lunch,salad,10
+Kale Salad with Feta,lunch,salad,10
+Kale Salad with Tuna,lunch,salad,20
+Kale Salad with Bacon,lunch,salad,20
+Kale Salad with Goat Cheese,lunch,salad,20
+Kale Salad with Steak,dinner,salad,15
+Kale Salad with Avocado,lunch,salad,20
+Kale Salad with Quinoa,lunch,salad,15
+"Raspberry, Strawberry and Peach Fruit Salad",snack,salad,15
+"Blackberry, Mango and Grape Fruit Salad",snack,salad,10
+"Apple, Pear and Raspberry Fruit Salad",snack,salad,10
+"Cantaloupe, Blackberry and Pineapple Fruit Salad",snack,salad,15
+"Blueberry, Pear and Apple Fruit Salad",snack,salad,10
+"Strawberry, Raspberry and Cantaloupe Fruit Salad",snack,salad,10
+"Orange, Strawberry and Cantaloupe Fruit Salad",snack,salad,15
+"Orange, Grape and Strawberry Fruit Salad",snack,salad,10
+"Grape, Pear and Peach Fruit Salad",snack,salad,10
+"Blueberry, Pomegranate and Blackberry Fruit Salad",snack,salad,15
+"Pineapple, Blueberry and Pear Fruit Salad",snack,salad,10
+"Orange, Pomegranate and Grape Fruit Salad",snack,salad,15
+"Pomegranate, Grape and Peach Fruit Salad",snack,salad,10
+"Orange, Banana and Grape Fruit Salad",snack,salad,10
+"Pomegranate, Peach and Strawberry Fruit Salad",snack,salad,10
+"Raspberry, Orange and Pomegranate Fruit Salad",snack,salad,10
+"Cantaloupe, Grape and Grape Fruit Salad",snack,salad,10
+"Orange, Pomegranate and Raspberry Fruit Salad",snack,salad,15
+"Pomegranate, Strawberry and Raspberry Fruit Salad",snack,salad,10
+"Raspberry, Pineapple and Grape Fruit Salad",snack,salad,15
+"Kiwi, Mango and Peach Fruit Salad",snack,salad,15
+"Watermelon, Mango and Strawberry Fruit Salad",snack,salad,10
+"Pear, Grape and Orange Fruit Salad",snack,salad,15
+"Strawberry, Pomegranate and Kiwi Fruit Salad",snack,salad,15
+"Apple, Strawberry and Grape Fruit Salad",snack,salad,10
+"Pomegranate, Grape and Orange Fruit Salad",snack,salad,15
+"Blackberry, Grape and Pomegranate Fruit Salad",snack,salad,10
+"Blueberry, Pomegranate and Strawberry Fruit Salad",snack,salad,10
+"Grape, Kiwi and Raspberry Fruit Salad",snack,salad,10
+"Pear, Watermelon and Pomegranate Fruit Salad",snack,salad,15
+"Pomegranate, Cantaloupe and Watermelon Fruit Salad",snack,salad,10
+"Strawberry, Kiwi and Mango Fruit Salad",snack,salad,10
+"Blueberry, Pomegranate and Cantaloupe Fruit Salad",snack,salad,10
+"Mango, Blackberry and Cantaloupe Fruit Salad",snack,salad,15
+"Pear, Apple and Mango Fruit Salad",snack,salad,15
+"Pear, Strawberry and Cantaloupe Fruit Salad",snack,salad,10
+"Blueberry, Orange and Mango Fruit Salad",snack,salad,15
+"Grape, Raspberry and Kiwi Fruit Salad",snack,salad,10
+"Watermelon, Pineapple and Cantaloupe Fruit Salad",snack,salad,10
+"Cantaloupe, Blueberry and Strawberry Fruit Salad",snack,salad,10
+"Mango, Pear and Cantaloupe Fruit Salad",snack,salad,15
+"Grape, Pineapple and Blueberry Fruit Salad",snack,salad,15
+"Mango, Pineapple and Pear Fruit Salad",snack,salad,10
+"Peach, Pear and Banana Fruit Salad",snack,salad,15
+"Pineapple, Mango and Pear Fruit Salad",snack,salad,15
+"Pomegranate, Kiwi and Blackberry Fruit Salad",snack,salad,15
+"Blackberry, Peach and Orange Fruit Salad",snack,salad,15
+"Apple, Mango and Pineapple Fruit Salad",snack,salad,15
+"Raspberry, Grape and Watermelon Fruit Salad",snack,salad,10
+"Blackberry, Cantaloupe and Kiwi Fruit Salad",snack,salad,10
+"Watermelon, Cantaloupe and Raspberry Fruit Salad",snack,salad,15
+"Apple, Kiwi and Grape Fruit Salad",snack,salad,15
+"Peach, Raspberry and Cantaloupe Fruit Salad",snack,salad,15
+"Apple, Grape and Cantaloupe Fruit Salad",snack,salad,10
+"Cantaloupe, Blueberry and Pear Fruit Salad",snack,salad,15
+"Grape, Watermelon and Pomegranate Fruit Salad",snack,salad,15
+"Pomegranate, Kiwi and Banana Fruit Salad",snack,salad,15
+"Banana, Mango and Peach Fruit Salad",snack,salad,10
+"Mango, Kiwi and Raspberry Fruit Salad",snack,salad,10
+"Peach, Blackberry and Orange Fruit Salad",snack,salad,10
+Quinoa Mediterranean Salad,lunch,salad,25
+Quinoa Salad with Chickpea and Spinach,lunch,salad,35
+Quinoa Salad with Roasted Peppers,lunch,salad,35
+Quinoa Salad with Apple Walnut,lunch,salad,40
+Quinoa Salad with Black Bean and Corn,lunch,salad,40
+Quinoa Salad with Cranberry Pecan,lunch,salad,30
+Couscous Mediterranean Salad,lunch,salad,30
+Couscous Salad with Chickpea and Spinach,lunch,salad,30
+Couscous Salad with Roasted Peppers,lunch,salad,30
+Couscous Salad with Apple Walnut,lunch,salad,20
+Couscous Salad with Black Bean and Corn,lunch,salad,35
+Couscous Salad with Cranberry Pecan,lunch,salad,20
+Farro Mediterranean Salad,lunch,salad,35
+Farro Salad with Chickpea and Spinach,lunch,salad,40
+Farro Salad with Roasted Peppers,lunch,salad,30
+Farro Salad with Apple Walnut,lunch,salad,35
+Farro Salad with Black Bean and Corn,lunch,salad,25
+Farro Salad with Cranberry Pecan,lunch,salad,20
+Bulgur Mediterranean Salad,lunch,salad,20
+Bulgur Salad with Chickpea and Spinach,lunch,salad,20
+Bulgur Salad with Roasted Peppers,lunch,salad,20
+Bulgur Salad with Apple Walnut,lunch,salad,35
+Bulgur Salad with Black Bean and Corn,lunch,salad,20
+Bulgur Salad with Cranberry Pecan,lunch,salad,40
+Wild Rice Mediterranean Salad,lunch,salad,40
+Wild Rice Salad with Chickpea and Spinach,lunch,salad,25
+Wild Rice Salad with Roasted Peppers,lunch,salad,30
+Wild Rice Salad with Apple Walnut,lunch,salad,20
+Wild Rice Salad with Black Bean and Corn,lunch,salad,35
+Wild Rice Salad with Cranberry Pecan,lunch,salad,25
+Barley Mediterranean Salad,lunch,salad,35
+Barley Salad with Chickpea and Spinach,lunch,salad,25
+Barley Salad with Roasted Peppers,lunch,salad,20
+Barley Salad with Apple Walnut,lunch,salad,20
+Barley Salad with Black Bean and Corn,lunch,salad,20
+Barley Salad with Cranberry Pecan,lunch,salad,30
+Brown Rice Mediterranean Salad,lunch,salad,30
+Brown Rice Salad with Chickpea and Spinach,lunch,salad,35
+Brown Rice Salad with Roasted Peppers,lunch,salad,40
+Brown Rice Salad with Apple Walnut,lunch,salad,20
+Brown Rice Salad with Black Bean and Corn,lunch,salad,30
+Brown Rice Salad with Cranberry Pecan,lunch,salad,25
+Orzo Mediterranean Salad,lunch,salad,35
+Orzo Salad with Chickpea and Spinach,lunch,salad,40
+Orzo Salad with Roasted Peppers,lunch,salad,25
+Orzo Salad with Apple Walnut,lunch,salad,20
+Orzo Salad with Black Bean and Corn,lunch,salad,25
+Orzo Salad with Cranberry Pecan,lunch,salad,20
+Black Bean Salad,lunch,salad,15
+Kidney Bean Salad,lunch,salad,10
+Chickpea Salad,lunch,salad,15
+Cannellini Bean Salad,lunch,salad,15
+Pinto Bean Salad,lunch,salad,10
+Green Lentil Salad,lunch,salad,10
+White Bean Salad,lunch,salad,10
+Black Eyed Pea Salad,lunch,salad,15
+Classic Coleslaw,lunch,salad,15
+Asian Cabbage Slaw,lunch,salad,15
+Carrot Raisin Salad,lunch,salad,15
+Classic Potato Salad,lunch,salad,40
+Egg Salad,lunch,salad,20
+Tuna Salad,lunch,salad,10
+Chicken Salad,lunch,salad,15
+Caprese Salad,lunch,salad,10
+Greek Salad,lunch,salad,15
+Caesar Salad,lunch,salad,15
+Spinach Strawberry Salad,lunch,salad,10
+Beet and Goat Cheese Salad,lunch,salad,60
+Cucumber Tomato Salad,lunch,salad,10
+Waldorf Salad,lunch,salad,15
+Kale Caesar Salad,lunch,salad,15
+Broccoli Salad,lunch,salad,15
+Pasta Salad,lunch,salad,25
+Turkey and Swiss Sandwich on Naan,lunch,sandwich,15
+Turkey and Swiss Sandwich on White Bread,lunch,sandwich,20
+Turkey and Swiss Sandwich on Pita,lunch,sandwich,10
+Ham and Cheddar Sandwich on Whole Wheat Bread,lunch,sandwich,15
+Ham and Cheddar Sandwich on Ciabatta,lunch,sandwich,10
+Ham and Cheddar Sandwich on Croissant,lunch,sandwich,10
+Roast Beef and Provolone Sandwich on Sourdough,lunch,sandwich,10
+Roast Beef and Provolone Sandwich on Naan,lunch,sandwich,10
+Roast Beef and Provolone Sandwich on Bagel,lunch,sandwich,10
+Chicken Salad Sandwich on Ciabatta,lunch,sandwich,10
+Chicken Salad Sandwich on Bagel,lunch,sandwich,20
+Chicken Salad Sandwich on Whole Wheat Bread,lunch,sandwich,15
+Tuna Salad Sandwich on Sourdough,lunch,sandwich,15
+Tuna Salad Sandwich on Baguette,lunch,sandwich,15
+Tuna Salad Sandwich on White Bread,lunch,sandwich,20
+Egg Salad Sandwich on Sourdough,lunch,sandwich,10
+Egg Salad Sandwich on Ciabatta,lunch,sandwich,10
+Egg Salad Sandwich on Croissant,lunch,sandwich,15
+Caprese Sandwich on Whole Wheat Bread,lunch,sandwich,10
+Caprese Sandwich on Bagel,lunch,sandwich,15
+Caprese Sandwich on Sourdough,lunch,sandwich,15
+Grilled Cheese Sandwich on Whole Wheat Bread,lunch,sandwich,10
+Grilled Cheese Sandwich on Naan,lunch,sandwich,10
+Grilled Cheese Sandwich on Croissant,lunch,sandwich,20
+Avocado and Veggie Sandwich on Whole Wheat Bread,lunch,sandwich,20
+Avocado and Veggie Sandwich on Pita,lunch,sandwich,10
+Avocado and Veggie Sandwich on White Bread,lunch,sandwich,15
+Hummus and Veggie Sandwich on Bagel,lunch,sandwich,20
+Hummus and Veggie Sandwich on Sourdough,lunch,sandwich,20
+Hummus and Veggie Sandwich on White Bread,lunch,sandwich,10
+Peanut Butter and Jelly Sandwich on Croissant,lunch,sandwich,15
+Peanut Butter and Jelly Sandwich on Baguette,lunch,sandwich,15
+Peanut Butter and Jelly Sandwich on Naan,lunch,sandwich,15
+Peanut Butter and Banana Sandwich on Sourdough,breakfast,sandwich,15
+Peanut Butter and Banana Sandwich on Bagel,breakfast,sandwich,15
+Peanut Butter and Banana Sandwich on White Bread,breakfast,sandwich,15
+Egg and Cheese Sandwich on Bagel,breakfast,sandwich,20
+Egg and Cheese Sandwich on Croissant,breakfast,sandwich,10
+Egg and Cheese Sandwich on English Muffin,breakfast,sandwich,10
+Bacon and Egg Sandwich on White Bread,breakfast,sandwich,20
+Bacon and Egg Sandwich on Sourdough,breakfast,sandwich,15
+Bacon and Egg Sandwich on English Muffin,breakfast,sandwich,10
+Sausage and Egg Sandwich on Croissant,breakfast,sandwich,10
+Sausage and Egg Sandwich on Sourdough,breakfast,sandwich,10
+Sausage and Egg Sandwich on English Muffin,breakfast,sandwich,20
+Fried Egg and Avocado Sandwich on Bagel,breakfast,sandwich,10
+Fried Egg and Avocado Sandwich on Croissant,breakfast,sandwich,10
+Fried Egg and Avocado Sandwich on White Bread,breakfast,sandwich,10
+Bacon Lettuce and Tomato Sandwich on Baguette,lunch,sandwich,10
+Bacon Lettuce and Tomato Sandwich on Whole Wheat Bread,lunch,sandwich,15
+Bacon Lettuce and Tomato Sandwich on White Bread,lunch,sandwich,10
+Turkey Bacon Club Sandwich on Croissant,lunch,sandwich,10
+Turkey Bacon Club Sandwich on White Bread,lunch,sandwich,15
+Turkey Bacon Club Sandwich on Ciabatta,lunch,sandwich,10
+Tuna Melt Sandwich on Sourdough,lunch,sandwich,15
+Tuna Melt Sandwich on Baguette,lunch,sandwich,10
+Tuna Melt Sandwich on Whole Wheat Bread,lunch,sandwich,10
+Chicken Parmesan Sandwich on Whole Wheat Bread,dinner,sandwich,10
+Chicken Parmesan Sandwich on Ciabatta,dinner,sandwich,15
+Chicken Parmesan Sandwich on Baguette,dinner,sandwich,20
+Meatball Sandwich on Pita,dinner,sandwich,15
+Meatball Sandwich on Baguette,dinner,sandwich,15
+Meatball Sandwich on Sourdough,dinner,sandwich,10
+Italian Cold Cut Sandwich on Baguette,lunch,sandwich,20
+Italian Cold Cut Sandwich on Sourdough,lunch,sandwich,10
+Italian Cold Cut Sandwich on Croissant,lunch,sandwich,20
+Smoked Salmon and Cream Cheese Sandwich on Baguette,lunch,sandwich,10
+Smoked Salmon and Cream Cheese Sandwich on White Bread,lunch,sandwich,20
+Smoked Salmon and Cream Cheese Sandwich on Bagel,lunch,sandwich,15
+Steak and Onion Sandwich on Sourdough,dinner,sandwich,20
+Steak and Onion Sandwich on Pita,dinner,sandwich,10
+Steak and Onion Sandwich on Whole Wheat Bread,dinner,sandwich,10
+Crispy Fish Sandwich on Sourdough,dinner,sandwich,15
+Crispy Fish Sandwich on Bagel,dinner,sandwich,10
+Crispy Fish Sandwich on Baguette,dinner,sandwich,20
+Tofu Banh Mi Style Sandwich on Ciabatta,lunch,sandwich,20
+Tofu Banh Mi Style Sandwich on Croissant,lunch,sandwich,20
+Tofu Banh Mi Style Sandwich on Sourdough,lunch,sandwich,20
+Grilled Vegetable Sandwich on White Bread,lunch,sandwich,10
+Grilled Vegetable Sandwich on Naan,lunch,sandwich,10
+Grilled Vegetable Sandwich on Ciabatta,lunch,sandwich,15
+Portobello and Provolone Sandwich on Pita,lunch,sandwich,15
+Portobello and Provolone Sandwich on Baguette,lunch,sandwich,20
+Portobello and Provolone Sandwich on Sourdough,lunch,sandwich,15
+Reuben,lunch,sandwich,15
+Cheeseburger,dinner,sandwich,20
+Bacon Cheeseburger,dinner,sandwich,25
+Turkey Burger,dinner,sandwich,15
+Black Bean Burger,dinner,sandwich,15
+Pulled Pork,dinner,sandwich,25
+Philly Cheesesteak,dinner,sandwich,20
+Chili Cheese Hot Dog,dinner,sandwich,20
+Classic Hot Dog,dinner,sandwich,20
+Bratwurst and Sauerkraut,dinner,sandwich,25
+Sausage and Pepper,dinner,sandwich,20
+Falafel-Style Chickpea Pita,lunch,sandwich,20
+Chicken Gyro,dinner,sandwich,15
+Lamb Gyro,dinner,sandwich,20
+Chicken Caesar Wrap,lunch,sandwich,25
+Turkey and Avocado Wrap,lunch,sandwich,15
+Breakfast Burrito,breakfast,sandwich,15
+Veggie Hummus Wrap,lunch,sandwich,15
+Lobster Roll,dinner,sandwich,10
+Shrimp Po Boy,dinner,sandwich,15
+Monte Cristo,lunch,sandwich,10
+Croque Monsieur,lunch,sandwich,15
+Open-Face Egg and Tomato,breakfast,sandwich,25
+Avocado Toast,breakfast,sandwich,10
+Ricotta and Honey Toast,breakfast,sandwich,15
+Cinnamon Toast,breakfast,sandwich,20
+Fusilli with Tomato Basil,dinner,pasta,20
+Penne with Tomato Basil,dinner,pasta,30
+Orecchiette with Tomato Basil,dinner,pasta,35
+Fettuccine with Tomato Basil,dinner,pasta,35
+Ziti with Tomato Basil,dinner,pasta,25
+Linguine with Tomato Basil,dinner,pasta,35
+Pappardelle with Tomato Basil,dinner,pasta,25
+Penne with Alfredo,dinner,pasta,35
+Spaghetti with Alfredo,dinner,pasta,25
+Fettuccine with Alfredo,dinner,pasta,35
+Rigatoni with Alfredo,dinner,pasta,30
+Linguine with Alfredo,dinner,pasta,35
+Spaghetti with Garlic and Oil,dinner,pasta,25
+Linguine with Garlic and Oil,dinner,pasta,15
+Fettuccine with Garlic and Oil,dinner,pasta,30
+Tagliatelle with Garlic and Oil,dinner,pasta,30
+Rigatoni with Meat Sauce,dinner,pasta,40
+Spaghetti with Meat Sauce,dinner,pasta,35
+Penne with Meat Sauce,dinner,pasta,35
+Fusilli with Meat Sauce,dinner,pasta,35
+Linguine with Meat Sauce,dinner,pasta,50
+Ziti with Sausage and Peppers,dinner,pasta,30
+Rigatoni with Sausage and Peppers,dinner,pasta,35
+Rotini with Sausage and Peppers,dinner,pasta,30
+Elbow Macaroni with Sausage and Peppers,dinner,pasta,35
+Orecchiette with Sausage and Peppers,dinner,pasta,45
+Penne with Sausage and Peppers,dinner,pasta,30
+Farfalle with Sausage and Peppers,dinner,pasta,40
+Tagliatelle with Shrimp Scampi,dinner,pasta,20
+Pappardelle with Shrimp Scampi,dinner,pasta,35
+Capellini with Shrimp Scampi,dinner,pasta,30
+Fettuccine with Shrimp Scampi,dinner,pasta,35
+Linguine with Shrimp Scampi,dinner,pasta,20
+Spaghetti with Shrimp Scampi,dinner,pasta,25
+Bucatini with Shrimp Scampi,dinner,pasta,30
+Rigatoni with Creamy Mushroom,dinner,pasta,25
+Pappardelle with Creamy Mushroom,dinner,pasta,25
+Linguine with Creamy Mushroom,dinner,pasta,30
+Penne with Creamy Mushroom,dinner,pasta,35
+Fettuccine with Creamy Mushroom,dinner,pasta,35
+Spaghetti with Creamy Mushroom,dinner,pasta,40
+Farfalle with Primavera,dinner,pasta,35
+Fusilli with Primavera,dinner,pasta,25
+Rigatoni with Primavera,dinner,pasta,35
+Rotini with Primavera,dinner,pasta,25
+Fettuccine with Primavera,dinner,pasta,25
+Penne with Primavera,dinner,pasta,40
+Bucatini with Carbonara,dinner,pasta,25
+Spaghetti with Carbonara,dinner,pasta,35
+Linguine with Carbonara,dinner,pasta,30
+Rigatoni with Carbonara,dinner,pasta,20
+Fusilli with Basil Pesto,dinner,pasta,25
+Farfalle with Basil Pesto,dinner,pasta,15
+Linguine with Basil Pesto,dinner,pasta,20
+Spaghetti with Basil Pesto,dinner,pasta,25
+Rotini with Basil Pesto,dinner,pasta,30
+Penne with Basil Pesto,dinner,pasta,30
+Fettuccine with Basil Pesto,dinner,pasta,30
+Linguine with Lemon and Tuna,dinner,pasta,15
+Penne with Lemon and Tuna,dinner,pasta,20
+Fusilli with Lemon and Tuna,dinner,pasta,20
+Spaghetti with Lemon and Tuna,dinner,pasta,30
+Rigatoni with Spinach and Ricotta,dinner,pasta,30
+Rotini with Spinach and Ricotta,dinner,pasta,35
+Penne with Spinach and Ricotta,dinner,pasta,20
+Farfalle with Spinach and Ricotta,dinner,pasta,20
+Fusilli with Spinach and Ricotta,dinner,pasta,30
+Fettuccine with Chicken and Broccoli Alfredo,dinner,pasta,40
+Linguine with Chicken and Broccoli Alfredo,dinner,pasta,35
+Penne with Chicken and Broccoli Alfredo,dinner,pasta,35
+Rigatoni with Chicken and Broccoli Alfredo,dinner,pasta,40
+Tagliatelle with Bolognese,dinner,pasta,120
+Rigatoni with Bolognese,dinner,pasta,115
+Pappardelle with Bolognese,dinner,pasta,115
+Fettuccine with Bolognese,dinner,pasta,115
+Penne with Arrabbiata,dinner,pasta,30
+Rigatoni with Arrabbiata,dinner,pasta,20
+Bucatini with Arrabbiata,dinner,pasta,30
+Spaghetti with Arrabbiata,dinner,pasta,25
+Penne with Vodka Sauce,dinner,pasta,25
+Farfalle with Vodka Sauce,dinner,pasta,25
+Ziti with Vodka Sauce,dinner,pasta,30
+Rigatoni with Vodka Sauce,dinner,pasta,40
+Linguine with Clam Sauce,dinner,pasta,30
+Tagliatelle with Clam Sauce,dinner,pasta,30
+Fettuccine with Clam Sauce,dinner,pasta,40
+Spaghetti with Clam Sauce,dinner,pasta,35
+Rigatoni with Roasted Vegetable,dinner,pasta,50
+Fusilli with Roasted Vegetable,dinner,pasta,35
+Rotini with Roasted Vegetable,dinner,pasta,50
+Farfalle with Roasted Vegetable,dinner,pasta,40
+Penne with Roasted Vegetable,dinner,pasta,45
+Fusilli with Sausage and Kale,dinner,pasta,30
+Rigatoni with Sausage and Kale,dinner,pasta,40
+Penne with Sausage and Kale,dinner,pasta,40
+Farfalle with Sausage and Kale,dinner,pasta,30
+Elbow Macaroni and Cheese,dinner,pasta,40
+Bacon Elbow Macaroni and Cheese,dinner,pasta,40
+Broccoli Elbow Macaroni and Cheese,dinner,pasta,40
+Macaroni and Cheese,dinner,pasta,40
+Bacon Macaroni and Cheese,dinner,pasta,45
+Broccoli Macaroni and Cheese,dinner,pasta,35
+Penne and Cheese,dinner,pasta,40
+Bacon Penne and Cheese,dinner,pasta,35
+Broccoli Penne and Cheese,dinner,pasta,45
+Rotini and Cheese,dinner,pasta,30
+Bacon Rotini and Cheese,dinner,pasta,40
+Broccoli Rotini and Cheese,dinner,pasta,45
+Beef Lasagna,dinner,pasta,95
+Spinach Lasagna,dinner,pasta,85
+Sausage Lasagna,dinner,pasta,95
+Chicken Alfredo Lasagna,dinner,pasta,80
+Mushroom Lasagna,dinner,pasta,80
+Ravioli with Marinara,dinner,pasta,25
+Ravioli with Brown Butter and Sage,dinner,pasta,20
+Ravioli with Pesto,dinner,pasta,25
+Ravioli with Creamy Tomato,dinner,pasta,20
+Tortellini with Marinara,dinner,pasta,20
+Tortellini with Brown Butter and Sage,dinner,pasta,30
+Tortellini with Pesto,dinner,pasta,25
+Tortellini with Creamy Tomato,dinner,pasta,20
+Gnocchi with Marinara,dinner,pasta,20
+Gnocchi with Brown Butter and Sage,dinner,pasta,25
+Gnocchi with Pesto,dinner,pasta,30
+Gnocchi with Creamy Tomato,dinner,pasta,30
+Cheesy Chicken and Noodle Casserole,dinner,casserole,55
+Cheesy Chicken and Penne Casserole,dinner,casserole,70
+Cheesy Chicken and Potato Casserole,dinner,casserole,55
+Cheesy Chicken and Quinoa Casserole,dinner,casserole,60
+Cheesy Beef and Quinoa Casserole,dinner,casserole,50
+Cheesy Beef and Potato Casserole,dinner,casserole,50
+Cheesy Beef and Rice Casserole,dinner,casserole,65
+Cheesy Beef and Macaroni Casserole,dinner,casserole,65
+Cheesy Turkey and Penne Casserole,dinner,casserole,60
+Cheesy Turkey and Noodle Casserole,dinner,casserole,60
+Cheesy Turkey and Brown Rice Casserole,dinner,casserole,75
+Cheesy Turkey and Quinoa Casserole,dinner,casserole,60
+Cheesy Tuna and Rice Casserole,dinner,casserole,60
+Cheesy Tuna and Potato Casserole,dinner,casserole,50
+Cheesy Tuna and Quinoa Casserole,dinner,casserole,60
+Cheesy Tuna and Brown Rice Casserole,dinner,casserole,60
+Cheesy Sausage and Penne Casserole,dinner,casserole,55
+Cheesy Sausage and Noodle Casserole,dinner,casserole,65
+Cheesy Sausage and Macaroni Casserole,dinner,casserole,50
+Cheesy Sausage and Potato Casserole,dinner,casserole,50
+Cheesy Ham and Noodle Casserole,dinner,casserole,70
+Cheesy Ham and Quinoa Casserole,dinner,casserole,60
+Cheesy Ham and Potato Casserole,dinner,casserole,55
+Cheesy Ham and Sweet Potato Casserole,dinner,casserole,75
+Cheesy Kielbasa and Brown Rice Casserole,dinner,casserole,70
+Cheesy Kielbasa and Sweet Potato Casserole,dinner,casserole,60
+Cheesy Kielbasa and Potato Casserole,dinner,casserole,65
+Cheesy Kielbasa and Quinoa Casserole,dinner,casserole,75
+Cheesy Shrimp and Rice Casserole,dinner,casserole,50
+Cheesy Shrimp and Quinoa Casserole,dinner,casserole,50
+Cheesy Shrimp and Sweet Potato Casserole,dinner,casserole,60
+Cheesy Shrimp and Brown Rice Casserole,dinner,casserole,70
+Cheesy Green Bean Casserole,dinner,casserole,45
+Cheesy Broccoli Casserole,dinner,casserole,55
+Cheesy Cauliflower Casserole,dinner,casserole,50
+Cheesy Zucchini Casserole,dinner,casserole,40
+Cheesy Sweet Potato Casserole,dinner,casserole,40
+Cheesy Spinach Casserole,dinner,casserole,55
+Cheesy Corn Casserole,dinner,casserole,55
+Cheesy Eggplant Casserole,dinner,casserole,45
+Cheesy Yellow Squash Casserole,dinner,casserole,50
+Cheesy Brussels Sprout Casserole,dinner,casserole,40
+Eggplant Parmesan,dinner,casserole,70
+Baked Ziti,dinner,casserole,50
+Chicken Enchilada Casserole,dinner,casserole,55
+Shepherd's Pie,dinner,casserole,70
+Cottage Pie,dinner,casserole,75
+Tuna Noodle Casserole,dinner,casserole,40
+Moussaka,dinner,casserole,95
+Scalloped Potato Casserole,dinner,casserole,90
+Chicken and Rice Casserole,dinner,casserole,65
+Taco Casserole,dinner,casserole,40
+Sausage Breakfast Casserole,breakfast,casserole,70
+Ham and Cheese Breakfast Casserole,breakfast,casserole,65
+Veggie Breakfast Casserole,breakfast,casserole,55
+Hash Brown Breakfast Casserole,breakfast,casserole,65
+Baked Oatmeal Casserole,breakfast,casserole,45
+Black Bean and Rice Casserole,dinner,casserole,50
+Stuffed Pepper Casserole,dinner,casserole,60
+Cauliflower Gratin,dinner,casserole,50
+Sweet Potato Casserole,dinner,casserole,65
+Peanut Chicken and Snap Pea Stir Fry,dinner,stir_fry,30
+Teriyaki Chicken and Carrot Stir Fry,dinner,stir_fry,25
+Peanut Chicken and Broccoli Stir Fry,dinner,stir_fry,15
+Hoisin Chicken and Green Bean Stir Fry,dinner,stir_fry,25
+Hoisin Chicken and Green Cabbage Stir Fry,dinner,stir_fry,15
+Chicken and Asparagus Stir Fry,dinner,stir_fry,20
+Teriyaki Chicken and Bok Choy Stir Fry,dinner,stir_fry,25
+Steak and Mushroom Stir Fry,dinner,stir_fry,30
+Peanut Steak and Green Bean Stir Fry,dinner,stir_fry,30
+Peanut Steak and Bok Choy Stir Fry,dinner,stir_fry,15
+Teriyaki Steak and Zucchini Stir Fry,dinner,stir_fry,25
+Peanut Steak and Green Cabbage Stir Fry,dinner,stir_fry,20
+Teriyaki Steak and Carrot Stir Fry,dinner,stir_fry,30
+Peanut Steak and Asparagus Stir Fry,dinner,stir_fry,20
+Shrimp and Zucchini Stir Fry,dinner,stir_fry,20
+Peanut Shrimp and Carrot Stir Fry,dinner,stir_fry,15
+Shrimp and Green Cabbage Stir Fry,dinner,stir_fry,20
+Teriyaki Shrimp and Mushroom Stir Fry,dinner,stir_fry,20
+Shrimp and Snap Pea Stir Fry,dinner,stir_fry,15
+Hoisin Shrimp and Broccoli Stir Fry,dinner,stir_fry,20
+Shrimp and Green Bean Stir Fry,dinner,stir_fry,20
+Teriyaki Pork Tenderloin and Broccoli Stir Fry,dinner,stir_fry,25
+Pork Tenderloin and Mushroom Stir Fry,dinner,stir_fry,30
+Hoisin Pork Tenderloin and Snap Pea Stir Fry,dinner,stir_fry,20
+Hoisin Pork Tenderloin and Asparagus Stir Fry,dinner,stir_fry,15
+Peanut Pork Tenderloin and Bok Choy Stir Fry,dinner,stir_fry,15
+Pork Tenderloin and Green Cabbage Stir Fry,dinner,stir_fry,30
+Peanut Pork Tenderloin and Red Pepper Stir Fry,dinner,stir_fry,20
+Peanut Tofu and Mushroom Stir Fry,dinner,stir_fry,30
+Peanut Tofu and Green Bean Stir Fry,dinner,stir_fry,30
+Teriyaki Tofu and Carrot Stir Fry,dinner,stir_fry,25
+Peanut Tofu and Bok Choy Stir Fry,dinner,stir_fry,15
+Hoisin Tofu and Zucchini Stir Fry,dinner,stir_fry,15
+Peanut Tofu and Snap Pea Stir Fry,dinner,stir_fry,30
+Peanut Tofu and Red Pepper Stir Fry,dinner,stir_fry,30
+Pork and Bok Choy Stir Fry,dinner,stir_fry,30
+Peanut Pork and Mushroom Stir Fry,dinner,stir_fry,15
+Peanut Pork and Snap Pea Stir Fry,dinner,stir_fry,25
+Peanut Pork and Broccoli Stir Fry,dinner,stir_fry,20
+Pork and Red Pepper Stir Fry,dinner,stir_fry,25
+Peanut Pork and Carrot Stir Fry,dinner,stir_fry,25
+Teriyaki Pork and Zucchini Stir Fry,dinner,stir_fry,30
+Teriyaki Salmon and Green Bean Stir Fry,dinner,stir_fry,20
+Salmon and Carrot Stir Fry,dinner,stir_fry,30
+Hoisin Salmon and Red Pepper Stir Fry,dinner,stir_fry,15
+Salmon and Asparagus Stir Fry,dinner,stir_fry,15
+Hoisin Salmon and Snap Pea Stir Fry,dinner,stir_fry,15
+Hoisin Salmon and Mushroom Stir Fry,dinner,stir_fry,25
+Salmon and Green Cabbage Stir Fry,dinner,stir_fry,30
+Chicken Fried Rice,dinner,stir_fry,15
+Shrimp Fried Rice,dinner,stir_fry,25
+Pork Fried Rice,dinner,stir_fry,15
+Chicken Egg Fried Rice,dinner,stir_fry,15
+Tofu Fried Rice,dinner,stir_fry,15
+Ham Fried Rice,dinner,stir_fry,25
+Kimchi Fried Rice,dinner,stir_fry,25
+Bacon Fried Rice,dinner,stir_fry,20
+Sausage Fried Rice,dinner,stir_fry,25
+Edamame Fried Rice,dinner,stir_fry,20
+Chicken Lo Mein,dinner,stir_fry,20
+Shrimp Lo Mein,dinner,stir_fry,20
+Steak Lo Mein,dinner,stir_fry,25
+Tofu Lo Mein,dinner,stir_fry,30
+Chicken Udon Stir Fry,dinner,stir_fry,25
+Shrimp Udon Stir Fry,dinner,stir_fry,20
+Steak Udon Stir Fry,dinner,stir_fry,25
+Tofu Udon Stir Fry,dinner,stir_fry,30
+Chicken Rice Noodle Stir Fry,dinner,stir_fry,25
+Shrimp Rice Noodle Stir Fry,dinner,stir_fry,20
+Steak Rice Noodle Stir Fry,dinner,stir_fry,25
+Tofu Rice Noodle Stir Fry,dinner,stir_fry,25
+Chicken Ramen Stir Fry,dinner,stir_fry,25
+Shrimp Ramen Stir Fry,dinner,stir_fry,25
+Steak Ramen Stir Fry,dinner,stir_fry,20
+Tofu Ramen Stir Fry,dinner,stir_fry,20
+Margherita Pizza,dinner,pizza,35
+Pepperoni Pizza,dinner,pizza,35
+Sausage and Pepper Pizza,dinner,pizza,25
+Hawaiian Pizza,dinner,pizza,45
+Garden Veggie Pizza,dinner,pizza,40
+BBQ Chicken Pizza,dinner,pizza,25
+White Garlic Pizza,dinner,pizza,25
+Mushroom and Onion Pizza,dinner,pizza,35
+Spinach and Feta Pizza,dinner,pizza,30
+Buffalo Chicken Pizza,dinner,pizza,40
+Four Cheese Pizza,dinner,pizza,30
+Prosciutto and Arugula Pizza,dinner,pizza,35
+Taco Pizza,dinner,pizza,35
+Greek Pizza,dinner,pizza,40
+Breakfast Pizza,breakfast,pizza,30
+Basil Pesto Pizza,dinner,pizza,30
+Fig and Prosciutto Pizza,dinner,pizza,25
+Pear and Gorgonzola Pizza,dinner,pizza,30
+Potato and Rosemary Pizza,dinner,pizza,40
+BLT Pizza,dinner,pizza,45
+Shrimp and Garlic Pizza,dinner,pizza,45
+Meatball Pizza,dinner,pizza,35
+Chicken Pesto Pizza,dinner,pizza,25
+Caramelized Onion and Goat Cheese Pizza,dinner,pizza,45
+Margherita Naan Pizza,dinner,pizza,25
+Pepperoni Naan Pizza,dinner,pizza,20
+Sausage and Pepper Naan Pizza,dinner,pizza,25
+Hawaiian Naan Pizza,dinner,pizza,20
+Garden Veggie Naan Pizza,dinner,pizza,25
+BBQ Chicken Naan Pizza,dinner,pizza,15
+White Garlic Naan Pizza,dinner,pizza,15
+Mushroom and Onion Naan Pizza,dinner,pizza,25
+Spinach and Feta Naan Pizza,dinner,pizza,25
+Buffalo Chicken Naan Pizza,dinner,pizza,20
+Four Cheese Naan Pizza,dinner,pizza,15
+Prosciutto and Arugula Naan Pizza,dinner,pizza,25
+Taco Naan Pizza,dinner,pizza,25
+Greek Naan Pizza,dinner,pizza,20
+Breakfast Naan Pizza,breakfast,pizza,15
+Basil Pesto Naan Pizza,dinner,pizza,25
+Burrito Shrimp Jasmine Rice Bowl,dinner,bowl,35
+Burrito Tofu Jasmine Rice Bowl,dinner,bowl,30
+Burrito Beef Jasmine Rice Bowl,dinner,bowl,25
+Burrito Beef Quinoa Bowl,dinner,bowl,30
+Burrito Shrimp Quinoa Bowl,dinner,bowl,30
+Burrito Chicken Quinoa Bowl,dinner,bowl,20
+Burrito Beef Bulgur Bowl,dinner,bowl,30
+Burrito Chicken Bulgur Bowl,dinner,bowl,25
+Burrito Shrimp Bulgur Bowl,dinner,bowl,35
+Burrito Shrimp Brown Rice Bowl,dinner,bowl,30
+Burrito Beef Brown Rice Bowl,dinner,bowl,20
+Burrito Chicken Brown Rice Bowl,dinner,bowl,20
+Teriyaki Salmon Jasmine Rice Bowl,dinner,bowl,20
+Teriyaki Chicken Thigh Jasmine Rice Bowl,dinner,bowl,25
+Teriyaki Tofu Jasmine Rice Bowl,dinner,bowl,20
+Teriyaki Salmon Couscous Bowl,dinner,bowl,35
+Teriyaki Chicken Thigh Couscous Bowl,dinner,bowl,35
+Teriyaki Pork Tenderloin Couscous Bowl,dinner,bowl,25
+Teriyaki Chicken Thigh Brown Rice Bowl,dinner,bowl,20
+Teriyaki Tofu Brown Rice Bowl,dinner,bowl,25
+Teriyaki Salmon Brown Rice Bowl,dinner,bowl,35
+Teriyaki Pork Tenderloin Farro Bowl,dinner,bowl,35
+Teriyaki Salmon Farro Bowl,dinner,bowl,35
+Teriyaki Tofu Farro Bowl,dinner,bowl,25
+Mediterranean Chicken Rice Bowl,lunch,bowl,35
+Mediterranean Shrimp Rice Bowl,lunch,bowl,20
+Mediterranean Ground Lamb Rice Bowl,lunch,bowl,30
+Mediterranean Chicken Quinoa Bowl,lunch,bowl,30
+Mediterranean Shrimp Quinoa Bowl,lunch,bowl,25
+Mediterranean Ground Lamb Quinoa Bowl,lunch,bowl,20
+Mediterranean Shrimp Couscous Bowl,lunch,bowl,30
+Mediterranean Chickpea Couscous Bowl,lunch,bowl,25
+Mediterranean Ground Lamb Couscous Bowl,lunch,bowl,35
+Mediterranean Chickpea Jasmine Rice Bowl,lunch,bowl,35
+Mediterranean Shrimp Jasmine Rice Bowl,lunch,bowl,35
+Mediterranean Chicken Jasmine Rice Bowl,lunch,bowl,35
+Poke Shrimp Farro Bowl,lunch,bowl,35
+Poke Tuna Farro Bowl,lunch,bowl,30
+Poke Tofu Farro Bowl,lunch,bowl,20
+Poke Tofu Jasmine Rice Bowl,lunch,bowl,20
+Poke Shrimp Jasmine Rice Bowl,lunch,bowl,20
+Poke Tuna Jasmine Rice Bowl,lunch,bowl,35
+Poke Tuna Bulgur Bowl,lunch,bowl,30
+Poke Salmon Bulgur Bowl,lunch,bowl,35
+Poke Shrimp Bulgur Bowl,lunch,bowl,30
+Poke Shrimp Basmati Rice Bowl,lunch,bowl,20
+Poke Salmon Basmati Rice Bowl,lunch,bowl,20
+Poke Tuna Basmati Rice Bowl,lunch,bowl,20
+Roasted Vegetable Tofu Brown Rice Bowl,lunch,bowl,20
+Roasted Vegetable Salmon Brown Rice Bowl,lunch,bowl,35
+Roasted Vegetable Chicken Brown Rice Bowl,lunch,bowl,35
+Roasted Vegetable Tofu Couscous Bowl,lunch,bowl,35
+Roasted Vegetable Chicken Egg Couscous Bowl,lunch,bowl,25
+Roasted Vegetable Chicken Couscous Bowl,lunch,bowl,20
+Roasted Vegetable Salmon Bulgur Bowl,lunch,bowl,35
+Roasted Vegetable Chicken Bulgur Bowl,lunch,bowl,25
+Roasted Vegetable Tofu Bulgur Bowl,lunch,bowl,20
+Roasted Vegetable Chicken Farro Bowl,lunch,bowl,20
+Roasted Vegetable Salmon Farro Bowl,lunch,bowl,35
+Roasted Vegetable Chicken Egg Farro Bowl,lunch,bowl,20
+Southwest Chicken Thigh Brown Rice Bowl,dinner,bowl,35
+Southwest Steak Brown Rice Bowl,dinner,bowl,30
+Southwest Pork Tenderloin Brown Rice Bowl,dinner,bowl,20
+Southwest Steak Quinoa Bowl,dinner,bowl,25
+Southwest Shrimp Quinoa Bowl,dinner,bowl,25
+Southwest Pork Tenderloin Quinoa Bowl,dinner,bowl,20
+Southwest Steak Couscous Bowl,dinner,bowl,30
+Southwest Shrimp Couscous Bowl,dinner,bowl,30
+Southwest Pork Tenderloin Couscous Bowl,dinner,bowl,25
+Southwest Pork Tenderloin Jasmine Rice Bowl,dinner,bowl,35
+Southwest Steak Jasmine Rice Bowl,dinner,bowl,20
+Southwest Chicken Thigh Jasmine Rice Bowl,dinner,bowl,20
+Peanut Shrimp Brown Rice Bowl,dinner,bowl,25
+Peanut Tofu Brown Rice Bowl,dinner,bowl,25
+Peanut Chicken Brown Rice Bowl,dinner,bowl,20
+Peanut Chicken Farro Bowl,dinner,bowl,25
+Peanut Tofu Farro Bowl,dinner,bowl,35
+Peanut Shrimp Farro Bowl,dinner,bowl,25
+Peanut Shrimp Couscous Bowl,dinner,bowl,25
+Peanut Chicken Couscous Bowl,dinner,bowl,30
+Peanut Tofu Couscous Bowl,dinner,bowl,35
+Peanut Chicken Basmati Rice Bowl,dinner,bowl,30
+Peanut Shrimp Basmati Rice Bowl,dinner,bowl,35
+Peanut Tofu Basmati Rice Bowl,dinner,bowl,25
+Greek Chicken Chicken Bulgur Bowl,dinner,bowl,20
+Greek Chicken Chicken Thigh Bulgur Bowl,dinner,bowl,35
+Greek Chicken Chicken Thigh Farro Bowl,dinner,bowl,35
+Greek Chicken Chicken Farro Bowl,dinner,bowl,20
+Greek Chicken Chicken Quinoa Bowl,dinner,bowl,25
+Greek Chicken Chicken Thigh Quinoa Bowl,dinner,bowl,25
+Greek Chicken Chicken Thigh Jasmine Rice Bowl,dinner,bowl,25
+Greek Chicken Chicken Jasmine Rice Bowl,dinner,bowl,30
+Blueberry Oatmeal Bowl,breakfast,bowl,15
+Blueberry Yogurt Bowl,breakfast,bowl,5
+Strawberry Oatmeal Bowl,breakfast,bowl,10
+Strawberry Yogurt Bowl,breakfast,bowl,10
+Banana Oatmeal Bowl,breakfast,bowl,15
+Banana Yogurt Bowl,breakfast,bowl,10
+Peach Oatmeal Bowl,breakfast,bowl,10
+Peach Yogurt Bowl,breakfast,bowl,10
+Raspberry Oatmeal Bowl,breakfast,bowl,10
+Raspberry Yogurt Bowl,breakfast,bowl,5
+Mango Oatmeal Bowl,breakfast,bowl,15
+Mango Yogurt Bowl,breakfast,bowl,10
+Blackberry Oatmeal Bowl,breakfast,bowl,10
+Blackberry Yogurt Bowl,breakfast,bowl,5
+Apple Oatmeal Bowl,breakfast,bowl,10
+Apple Yogurt Bowl,breakfast,bowl,10
+Pear Oatmeal Bowl,breakfast,bowl,15
+Pear Yogurt Bowl,breakfast,bowl,5
+Cranberry Oatmeal Bowl,breakfast,bowl,15
+Cranberry Yogurt Bowl,breakfast,bowl,5
+Acai Bowl,breakfast,bowl,10
+Savory Breakfast Bowl,breakfast,bowl,25
+Quinoa Breakfast Bowl,breakfast,bowl,20
+Chicken Burrito Bowl,dinner,bowl,30
+Korean Beef Bowl,dinner,bowl,25
+Maple Glazed Roast Chicken,dinner,roast,80
+Honey Mustard Roast Chicken,dinner,roast,100
+Garlic and Herb Roast Chicken,dinner,roast,80
+Dijon Crusted Roast Chicken,dinner,roast,85
+Smoked Paprika Roast Chicken,dinner,roast,75
+Orange and Herb Roast Chicken,dinner,roast,95
+Dijon Crusted Roast Turkey Breast,dinner,roast,105
+Cumin and Coriander Roast Turkey Breast,dinner,roast,110
+Garlic and Herb Roast Turkey Breast,dinner,roast,105
+Maple Glazed Roast Turkey Breast,dinner,roast,95
+Honey Mustard Roast Turkey Breast,dinner,roast,110
+Orange and Herb Roast Turkey Breast,dinner,roast,105
+Lemon and Thyme Roast Pork Loin,dinner,roast,75
+Orange and Herb Roast Pork Loin,dinner,roast,85
+Garlic and Herb Roast Pork Loin,dinner,roast,85
+Balsamic Roast Pork Loin,dinner,roast,75
+Honey Mustard Roast Pork Loin,dinner,roast,90
+Maple Glazed Roast Pork Loin,dinner,roast,75
+Honey Mustard Roast Pork,dinner,roast,260
+Balsamic Roast Pork,dinner,roast,285
+Dijon Crusted Roast Pork,dinner,roast,295
+Garlic and Herb Roast Pork,dinner,roast,255
+Orange and Herb Roast Pork,dinner,roast,250
+Cumin and Coriander Roast Pork,dinner,roast,270
+Cumin and Coriander Roast Leg of Lamb,dinner,roast,105
+Dijon Crusted Roast Leg of Lamb,dinner,roast,90
+Balsamic Roast Leg of Lamb,dinner,roast,115
+Maple Glazed Roast Leg of Lamb,dinner,roast,95
+Honey Mustard Roast Leg of Lamb,dinner,roast,100
+Orange and Herb Roast Leg of Lamb,dinner,roast,100
+Smoked Paprika Roast Beef Chuck Roast,dinner,roast,210
+Dijon Crusted Roast Beef Chuck Roast,dinner,roast,205
+Orange and Herb Roast Beef Chuck Roast,dinner,roast,200
+Maple Glazed Roast Beef Chuck Roast,dinner,roast,195
+Garlic and Herb Roast Beef Chuck Roast,dinner,roast,185
+Lemon and Thyme Roast Beef Chuck Roast,dinner,roast,200
+Garlic and Herb Roast Prime Rib,dinner,roast,120
+Maple Glazed Roast Prime Rib,dinner,roast,140
+Smoked Paprika Roast Prime Rib,dinner,roast,140
+Dijon Crusted Roast Prime Rib,dinner,roast,125
+Cumin and Coriander Roast Prime Rib,dinner,roast,120
+Balsamic Roast Prime Rib,dinner,roast,135
+Smoked Paprika Roast Duck,dinner,roast,120
+Lemon and Thyme Roast Duck,dinner,roast,120
+Honey Mustard Roast Duck,dinner,roast,135
+Orange and Herb Roast Duck,dinner,roast,145
+Garlic and Herb Roast Duck,dinner,roast,140
+Balsamic Roast Duck,dinner,roast,145
+Lemon and Thyme Roast Pork Tenderloin,dinner,roast,30
+Dijon Crusted Roast Pork Tenderloin,dinner,roast,45
+Maple Glazed Roast Pork Tenderloin,dinner,roast,35
+Orange and Herb Roast Pork Tenderloin,dinner,roast,45
+Smoked Paprika Roast Pork Tenderloin,dinner,roast,30
+Balsamic Roast Pork Tenderloin,dinner,roast,40
+Orange and Herb Roast Rack of Lamb,dinner,roast,30
+Smoked Paprika Roast Rack of Lamb,dinner,roast,40
+Lemon and Thyme Roast Rack of Lamb,dinner,roast,35
+Maple Glazed Roast Rack of Lamb,dinner,roast,35
+Cumin and Coriander Roast Rack of Lamb,dinner,roast,35
+Balsamic Roast Rack of Lamb,dinner,roast,35
+Balsamic Roast Brisket,dinner,roast,290
+Lemon and Thyme Roast Brisket,dinner,roast,295
+Maple Glazed Roast Brisket,dinner,roast,250
+Garlic and Herb Roast Brisket,dinner,roast,295
+Orange and Herb Roast Brisket,dinner,roast,270
+Dijon Crusted Roast Brisket,dinner,roast,250
+Cumin and Coriander Roasted Salmon,dinner,roast,30
+Maple Glazed Roasted Salmon,dinner,roast,20
+Garlic and Herb Roasted Salmon,dinner,roast,20
+Balsamic Roasted Salmon,dinner,roast,30
+Lemon and Thyme Roasted Salmon,dinner,roast,25
+Dijon Crusted Roasted Salmon,dinner,roast,20
+Lemon and Thyme Roasted Cod,dinner,roast,25
+Orange and Herb Roasted Cod,dinner,roast,25
+Balsamic Roasted Cod,dinner,roast,20
+Dijon Crusted Roasted Cod,dinner,roast,20
+Honey Mustard Roasted Cod,dinner,roast,20
+Cumin and Coriander Roasted Cod,dinner,roast,25
+Whole Roasted Cauliflower,dinner,roast,45
+Herb Roasted Butternut Squash Main,dinner,roast,55
+Herb Roasted Carrot Main,dinner,roast,55
+Herb Roasted Sweet Potato Main,dinner,roast,55
+Herb Roasted Eggplant Main,dinner,roast,55
+Mustard Herb Grilled Ribeye,dinner,grilled,20
+Cajun Grilled Ribeye,dinner,grilled,20
+BBQ Grilled Ribeye,dinner,grilled,15
+Lemon Herb Grilled Ribeye,dinner,grilled,25
+Chili Lime Grilled Sirloin,dinner,grilled,25
+Jerk Grilled Sirloin,dinner,grilled,25
+BBQ Grilled Sirloin,dinner,grilled,25
+Mustard Herb Grilled Sirloin,dinner,grilled,15
+BBQ Grilled Steak,dinner,grilled,20
+Garlic Butter Grilled Steak,dinner,grilled,20
+Teriyaki Grilled Steak,dinner,grilled,25
+Jerk Grilled Steak,dinner,grilled,20
+Garlic Butter Grilled Skirt Steak,dinner,grilled,15
+BBQ Grilled Skirt Steak,dinner,grilled,15
+Chili Lime Grilled Skirt Steak,dinner,grilled,20
+Cajun Grilled Skirt Steak,dinner,grilled,20
+Chili Lime Grilled Hanger Steak,dinner,grilled,15
+Lemon Herb Grilled Hanger Steak,dinner,grilled,15
+Jerk Grilled Hanger Steak,dinner,grilled,20
+Cajun Grilled Hanger Steak,dinner,grilled,15
+Garlic Butter Grilled T-Bone,dinner,grilled,20
+Teriyaki Grilled T-Bone,dinner,grilled,25
+Mustard Herb Grilled T-Bone,dinner,grilled,20
+Jerk Grilled T-Bone,dinner,grilled,20
+BBQ Grilled Filet Mignon,dinner,grilled,25
+Jerk Grilled Filet Mignon,dinner,grilled,20
+Lemon Herb Grilled Filet Mignon,dinner,grilled,25
+Chili Lime Grilled Filet Mignon,dinner,grilled,20
+Chili Lime Grilled Pork Chop,dinner,grilled,30
+Garlic Butter Grilled Pork Chop,dinner,grilled,30
+Jerk Grilled Pork Chop,dinner,grilled,20
+Mustard Herb Grilled Pork Chop,dinner,grilled,30
+Teriyaki Grilled Lamb Chop,dinner,grilled,25
+Mustard Herb Grilled Lamb Chop,dinner,grilled,25
+Garlic Butter Grilled Lamb Chop,dinner,grilled,20
+Chili Lime Grilled Lamb Chop,dinner,grilled,20
+Jerk Grilled Chicken,dinner,grilled,30
+Chili Lime Grilled Chicken,dinner,grilled,30
+Teriyaki Grilled Chicken,dinner,grilled,25
+BBQ Grilled Chicken,dinner,grilled,25
+Lemon Herb Grilled Chicken Thigh,dinner,grilled,40
+BBQ Grilled Chicken Thigh,dinner,grilled,40
+Cajun Grilled Chicken Thigh,dinner,grilled,35
+Garlic Butter Grilled Chicken Thigh,dinner,grilled,35
+Cajun Grilled Chicken Wing,dinner,grilled,45
+Teriyaki Grilled Chicken Wing,dinner,grilled,30
+Jerk Grilled Chicken Wing,dinner,grilled,30
+Lemon Herb Grilled Chicken Wing,dinner,grilled,30
+BBQ Grilled Salmon,dinner,grilled,15
+Garlic Butter Grilled Salmon,dinner,grilled,25
+Mustard Herb Grilled Salmon,dinner,grilled,15
+Teriyaki Grilled Salmon,dinner,grilled,20
+Lemon Herb Grilled Shrimp,dinner,grilled,10
+Cajun Grilled Shrimp,dinner,grilled,10
+Jerk Grilled Shrimp,dinner,grilled,15
+Chili Lime Grilled Shrimp,dinner,grilled,15
+Cajun Grilled Swordfish,dinner,grilled,20
+BBQ Grilled Swordfish,dinner,grilled,15
+Lemon Herb Grilled Swordfish,dinner,grilled,15
+Mustard Herb Grilled Swordfish,dinner,grilled,20
+Cajun Grilled Halibut,dinner,grilled,15
+Teriyaki Grilled Halibut,dinner,grilled,15
+Mustard Herb Grilled Halibut,dinner,grilled,15
+Lemon Herb Grilled Halibut,dinner,grilled,20
+Lemon Herb Grilled Tuna,dinner,grilled,15
+BBQ Grilled Tuna,dinner,grilled,15
+Mustard Herb Grilled Tuna,dinner,grilled,15
+Teriyaki Grilled Tuna,dinner,grilled,15
+Cajun Grilled Mahi Mahi,dinner,grilled,20
+BBQ Grilled Mahi Mahi,dinner,grilled,15
+Lemon Herb Grilled Mahi Mahi,dinner,grilled,20
+Teriyaki Grilled Mahi Mahi,dinner,grilled,15
+Teriyaki Grilled Bratwurst,dinner,grilled,25
+Chili Lime Grilled Bratwurst,dinner,grilled,30
+Jerk Grilled Bratwurst,dinner,grilled,30
+Cajun Grilled Bratwurst,dinner,grilled,25
+Cajun Grilled Sausage,dinner,grilled,30
+Jerk Grilled Sausage,dinner,grilled,30
+Teriyaki Grilled Sausage,dinner,grilled,30
+Chili Lime Grilled Sausage,dinner,grilled,30
+Grilled Zucchini,dinner,grilled,10
+Grilled Corn on the Cob,dinner,grilled,20
+Grilled Portobello,dinner,grilled,10
+Grilled Eggplant,dinner,grilled,10
+Grilled Asparagus,dinner,grilled,15
+Grilled Red Pepper,dinner,grilled,15
+Grilled Pineapple,dinner,grilled,15
+Grilled Peach,dinner,grilled,20
+Grilled Yellow Squash,dinner,grilled,10
+Grilled Green Onion,dinner,grilled,10
+Grilled Romaine,dinner,grilled,10
+Grilled Avocado,dinner,grilled,20
+Banana Bread,snack,breads,70
+Banana Muffins,breakfast,breads,30
+Zucchini Bread,snack,breads,75
+Zucchini Muffins,breakfast,breads,25
+Pumpkin Bread,snack,breads,55
+Pumpkin Muffins,breakfast,breads,30
+Cranberry Orange Bread,snack,breads,70
+Cranberry Orange Muffins,breakfast,breads,25
+Lemon Poppy Seed Bread,snack,breads,70
+Lemon Poppy Seed Muffins,breakfast,breads,25
+Apple Cinnamon Bread,snack,breads,75
+Apple Cinnamon Muffins,breakfast,breads,30
+Blueberry Bread,snack,breads,70
+Blueberry Muffins,breakfast,breads,30
+Date Nut Bread,snack,breads,75
+Date Nut Muffins,breakfast,breads,25
+Chocolate Chip Banana Bread,snack,breads,70
+Chocolate Chip Banana Muffins,breakfast,breads,35
+Pear Bread,snack,breads,60
+Pear Muffins,breakfast,breads,35
+Carrot Bread,snack,breads,70
+Carrot Muffins,breakfast,breads,25
+Strawberry Bread,snack,breads,70
+Strawberry Muffins,breakfast,breads,25
+Corn Muffins,breakfast,breads,25
+Oat Muffins,breakfast,breads,30
+Bran Muffins,breakfast,breads,30
+Raspberry Muffins,breakfast,breads,35
+Chocolate Chip Muffins,breakfast,breads,35
+Buttermilk Pancakes,breakfast,breads,25
+Blueberry Pancakes,breakfast,breads,25
+Banana Pancakes,breakfast,breads,30
+Chocolate Chip Pancakes,breakfast,breads,20
+Oat Pancakes,breakfast,breads,25
+Cornmeal Pancakes,breakfast,breads,30
+Ricotta Pancakes,breakfast,breads,30
+Pumpkin Pancakes,breakfast,breads,20
+Apple Cinnamon Pancakes,breakfast,breads,30
+Strawberry Pancakes,breakfast,breads,25
+Raspberry Pancakes,breakfast,breads,25
+Peach Pancakes,breakfast,breads,25
+Classic Waffles,breakfast,breads,30
+Buttermilk Waffles,breakfast,breads,30
+Blueberry Waffles,breakfast,breads,25
+Banana Waffles,breakfast,breads,25
+Cinnamon Waffles,breakfast,breads,35
+Oat Waffles,breakfast,breads,30
+Chocolate Chip Waffles,breakfast,breads,30
+Pecan Waffles,breakfast,breads,30
+Brioche French Toast,breakfast,breads,25
+Challah French Toast,breakfast,breads,15
+Baguette French Toast,breakfast,breads,20
+Sourdough French Toast,breakfast,breads,20
+White Bread French Toast,breakfast,breads,25
+Whole Wheat Bread French Toast,breakfast,breads,15
+Basic Crepes,breakfast,breads,25
+Strawberry Crepes,breakfast,breads,30
+Banana Crepes,breakfast,breads,35
+Lemon Crepes,breakfast,breads,35
+Savory Ham and Cheese Crepes,breakfast,breads,30
+Cranberry Scones,breakfast,breads,30
+Blueberry Scones,breakfast,breads,30
+Cheddar and Chive Scones,breakfast,breads,35
+Lemon Scones,breakfast,breads,35
+Oat Scones,breakfast,breads,35
+Raisin Scones,breakfast,breads,35
+Pecan Maple Scones,breakfast,breads,35
+Apple Scones,breakfast,breads,35
+Buttermilk Biscuits,breakfast,breads,25
+Cheddar Biscuits,breakfast,breads,30
+Herb Biscuits,breakfast,breads,30
+Garlic Biscuits,breakfast,breads,25
+Black Pepper Biscuits,breakfast,breads,20
+Sweet Potato Biscuits,breakfast,breads,20
+Classic Cornbread,dinner,breads,35
+Jalapeno Cheddar Cornbread,dinner,breads,30
+Honey Cornbread,dinner,breads,30
+Skillet Cornbread,dinner,breads,30
+Rosemary Focaccia,dinner,breads,85
+Olive Focaccia,dinner,breads,85
+Cherry Tomato Focaccia,dinner,breads,90
+Garlic Focaccia,dinner,breads,100
+Onion Focaccia,dinner,breads,85
+Soft Dinner Rolls,dinner,breads,100
+Garlic Butter Rolls,dinner,breads,100
+Whole Wheat Rolls,dinner,breads,90
+Honey Rolls,dinner,breads,80
+Pretzel Rolls,dinner,breads,85
+Sandwich White Bread,snack,breads,180
+Honey Whole Wheat Bread,snack,breads,150
+Rye Bread,snack,breads,170
+Irish Soda Bread,snack,breads,55
+Oatmeal Bread,snack,breads,135
+Cinnamon Raisin Bread,snack,breads,140
+Seeded Multigrain Bread,snack,breads,120
+Homemade Pita Bread,snack,breads,130
+Homemade Naan Bread,snack,breads,125
+Challah Bread,snack,breads,160
+Classic Hummus,snack,dip,10
+Roasted Red Pepper Hummus,snack,dip,15
+Beet Hummus,snack,dip,15
+Spicy Hummus,snack,dip,10
+Avocado Hummus,snack,dip,10
+Roasted Garlic Hummus,snack,dip,15
+Sun Dried Tomato Hummus,snack,dip,10
+Pumpkin Hummus,snack,dip,10
+Classic Guacamole,snack,dip,15
+Mango Guacamole,snack,dip,15
+Chunky Guacamole,snack,dip,10
+Pineapple Guacamole,snack,dip,15
+Pomegranate Guacamole,snack,dip,15
+Fresh Tomato Salsa,snack,dip,10
+Tomatillo Verde Salsa,snack,dip,10
+Mango Salsa,snack,dip,15
+Pineapple Salsa,snack,dip,15
+Corn and Black Bean Salsa,snack,dip,20
+Peach Salsa,snack,dip,20
+Roasted Tomato Salsa,snack,dip,25
+Spinach Artichoke Dip,snack,dip,35
+Queso,snack,dip,15
+Refried Bean Dip,snack,dip,25
+French Onion Dip,snack,dip,45
+Tzatziki,snack,dip,10
+Baba Ganoush,snack,dip,50
+Buffalo Chicken Dip,snack,dip,35
+Pimento Cheese,snack,dip,10
+Whipped Feta Dip,snack,dip,10
+Crab Dip,snack,dip,30
+Smoked Salmon Dip,snack,dip,10
+White Bean Dip,snack,dip,10
+Edamame Hummus,snack,dip,10
+Peanut Dip,snack,dip,10
+Ranch Style Yogurt Dip,snack,dip,10
+Black Bean Dip,snack,dip,10
+Caramelized Onion Dip,snack,dip,50
+Roasted Eggplant Dip,snack,dip,45
+Beet and Yogurt Dip,snack,dip,55
+Cheddar Beer Dip,snack,dip,20
+Pizza Dip,snack,dip,30
+Chickpea and Herb Dip,snack,dip,10
+Basic Marinara Sauce,dinner,sauce,40
+Roasted Tomato Sauce,dinner,sauce,70
+Pesto Genovese,dinner,sauce,15
+Cilantro Pesto,dinner,sauce,15
+Arugula Walnut Pesto,dinner,sauce,15
+Spinach Pesto,dinner,sauce,15
+Bechamel Sauce,dinner,sauce,15
+Cheese Sauce,dinner,sauce,15
+Alfredo Sauce,dinner,sauce,15
+Chimichurri,dinner,sauce,10
+Salsa Verde,dinner,sauce,25
+Homemade Barbecue Sauce,dinner,sauce,25
+Teriyaki Glaze,dinner,sauce,15
+Peanut Sauce,dinner,sauce,10
+Tahini Lemon Sauce,dinner,sauce,10
+Hollandaise Sauce,dinner,sauce,15
+Chicken Gravy,dinner,sauce,15
+Mushroom Gravy,dinner,sauce,25
+Cranberry Sauce,dinner,sauce,20
+Applesauce,dinner,sauce,35
+Caramel Sauce,dinner,sauce,20
+Chocolate Sauce,dinner,sauce,15
+Raspberry Coulis,dinner,sauce,15
+Strawberry Sauce,dinner,sauce,15
+Blueberry Compote,dinner,sauce,15
+Lemon Butter Sauce,dinner,sauce,15
+Garlic Butter Sauce,dinner,sauce,10
+Coconut Curry Sauce,dinner,sauce,25
+Enchilada Sauce,dinner,sauce,20
+Hot Honey,dinner,sauce,10
+Honey Mustard Dressing,dinner,sauce,5
+Balsamic Vinaigrette,dinner,sauce,5
+Lemon Vinaigrette,dinner,sauce,5
+Caesar Dressing,dinner,sauce,10
+Tartar Sauce,dinner,sauce,10
+Gochujang Style Sauce,dinner,sauce,10
+Red Wine Reduction,dinner,sauce,30
+Mango Chutney Style Sauce,dinner,sauce,35
+Vodka Tomato Sauce,dinner,sauce,30
+Roasted Red Pepper Sauce,dinner,sauce,15
+Harissa Style Sauce,dinner,sauce,15
+Garlic Roasted Broccoli,dinner,side_dish,30
+Spiced Roasted Broccoli,dinner,side_dish,40
+Maple Roasted Broccoli,dinner,side_dish,25
+Lemon Roasted Cauliflower,dinner,side_dish,45
+Maple Roasted Cauliflower,dinner,side_dish,45
+Garlic Roasted Cauliflower,dinner,side_dish,45
+Parmesan Roasted Brussels Sprout,dinner,side_dish,25
+Garlic Roasted Brussels Sprout,dinner,side_dish,35
+Lemon Roasted Brussels Sprout,dinner,side_dish,25
+Maple Roasted Carrot,dinner,side_dish,45
+Parmesan Roasted Carrot,dinner,side_dish,40
+Honey Glazed Roasted Carrot,dinner,side_dish,25
+Maple Roasted Sweet Potato,dinner,side_dish,40
+Garlic Roasted Sweet Potato,dinner,side_dish,35
+Lemon Roasted Sweet Potato,dinner,side_dish,35
+Parmesan Roasted Asparagus,dinner,side_dish,35
+Lemon Roasted Asparagus,dinner,side_dish,40
+Honey Glazed Roasted Asparagus,dinner,side_dish,45
+Lemon Roasted Zucchini,dinner,side_dish,30
+Balsamic Roasted Zucchini,dinner,side_dish,30
+Parmesan Roasted Zucchini,dinner,side_dish,45
+Spiced Roasted Green Bean,dinner,side_dish,40
+Honey Glazed Roasted Green Bean,dinner,side_dish,45
+Garlic Roasted Green Bean,dinner,side_dish,45
+Parmesan Roasted Beet,dinner,side_dish,45
+Spiced Roasted Beet,dinner,side_dish,40
+Garlic Roasted Beet,dinner,side_dish,25
+Spiced Roasted Parsnip,dinner,side_dish,35
+Balsamic Roasted Parsnip,dinner,side_dish,40
+Garlic Roasted Parsnip,dinner,side_dish,30
+Maple Roasted Butternut Squash,dinner,side_dish,40
+Balsamic Roasted Butternut Squash,dinner,side_dish,25
+Lemon Roasted Butternut Squash,dinner,side_dish,45
+Spiced Roasted Green Cabbage,dinner,side_dish,25
+Maple Roasted Green Cabbage,dinner,side_dish,45
+Lemon Roasted Green Cabbage,dinner,side_dish,30
+Balsamic Roasted Fennel Bulb,dinner,side_dish,30
+Parmesan Roasted Fennel Bulb,dinner,side_dish,30
+Maple Roasted Fennel Bulb,dinner,side_dish,35
+Honey Glazed Roasted Eggplant,dinner,side_dish,25
+Lemon Roasted Eggplant,dinner,side_dish,35
+Spiced Roasted Eggplant,dinner,side_dish,30
+Lemon Roasted Yellow Squash,dinner,side_dish,35
+Spiced Roasted Yellow Squash,dinner,side_dish,45
+Honey Glazed Roasted Yellow Squash,dinner,side_dish,35
+Balsamic Roasted Red Pepper,dinner,side_dish,30
+Maple Roasted Red Pepper,dinner,side_dish,45
+Spiced Roasted Red Pepper,dinner,side_dish,30
+Garlic Roasted Mushroom,dinner,side_dish,35
+Spiced Roasted Mushroom,dinner,side_dish,30
+Parmesan Roasted Mushroom,dinner,side_dish,35
+Garlic Roasted Turnip,dinner,side_dish,30
+Honey Glazed Roasted Turnip,dinner,side_dish,40
+Lemon Roasted Turnip,dinner,side_dish,25
+Spiced Roasted Acorn Squash,dinner,side_dish,30
+Maple Roasted Acorn Squash,dinner,side_dish,40
+Parmesan Roasted Acorn Squash,dinner,side_dish,35
+Lemon Roasted Okra,dinner,side_dish,45
+Honey Glazed Roasted Okra,dinner,side_dish,40
+Parmesan Roasted Okra,dinner,side_dish,25
+Maple Roasted Potato,dinner,side_dish,30
+Honey Glazed Roasted Potato,dinner,side_dish,35
+Balsamic Roasted Potato,dinner,side_dish,25
+Spiced Roasted Potato,dinner,side_dish,40
+Parmesan Roasted Potato,dinner,side_dish,25
+Honey Glazed Roasted Red Potatoes,dinner,side_dish,25
+Parmesan Roasted Red Potatoes,dinner,side_dish,35
+Spiced Roasted Red Potatoes,dinner,side_dish,30
+Spiced Roasted Kohlrabi,dinner,side_dish,45
+Garlic Roasted Kohlrabi,dinner,side_dish,35
+Lemon Roasted Kohlrabi,dinner,side_dish,35
+Parmesan Roasted Rutabaga,dinner,side_dish,30
+Lemon Roasted Rutabaga,dinner,side_dish,45
+Spiced Roasted Rutabaga,dinner,side_dish,40
+Garlic Mashed Potatoes,dinner,side_dish,35
+Cheddar Mashed Potatoes,dinner,side_dish,35
+Sweet Potato Mash,dinner,side_dish,35
+Cauliflower Mash,dinner,side_dish,30
+Parsnip Mash,dinner,side_dish,30
+Sour Cream Mashed Potatoes,dinner,side_dish,35
+Crispy Roasted Potatoes,dinner,side_dish,45
+Potato Wedges,dinner,side_dish,45
+Hash Browns,dinner,side_dish,25
+Au Gratin Potatoes,dinner,side_dish,75
+Rice Pilaf,dinner,side_dish,30
+Wild Rice Pilaf,dinner,side_dish,55
+Cilantro Lime Rice,dinner,side_dish,25
+Coconut Rice,dinner,side_dish,25
+Mushroom Risotto,dinner,side_dish,45
+Lemon Asparagus Risotto,dinner,side_dish,45
+Spanish Rice,dinner,side_dish,35
+Rice and Beans,dinner,side_dish,35
+Boston Baked Beans,dinner,side_dish,150
+Green Beans Almondine,dinner,side_dish,20
+Southern Collard Greens,dinner,side_dish,60
+Garlic Sauteed Spinach,dinner,side_dish,10
+Creamed Spinach,dinner,side_dish,20
+Sauteed Mushrooms,dinner,side_dish,15
+Buttered Corn on the Cob,dinner,side_dish,15
+Elote Style Corn,dinner,side_dish,20
+Cheese Grits,dinner,side_dish,30
+Parmesan Polenta,dinner,side_dish,35
+Classic Bread Stuffing,dinner,side_dish,60
+Cornbread Stuffing,dinner,side_dish,60
+Garlic Bread,dinner,side_dish,15
+Roasted Garlic Mashed Cauliflower,dinner,side_dish,30
+Braised Red Cabbage,dinner,side_dish,45
+Sauteed Kale with Garlic,dinner,side_dish,15
+Honey Glazed Carrots,dinner,side_dish,25
+Steamed Broccoli with Lemon,dinner,side_dish,15
+Ratatouille,dinner,side_dish,60
+Couscous with Herbs,dinner,side_dish,15
+Quinoa Pilaf,dinner,side_dish,30
+Buttered Egg Noodles,dinner,side_dish,15
+Pickled Red Onions,dinner,side_dish,15
+Sauteed Green Beans with Bacon,dinner,side_dish,20
+Mac Salad,dinner,side_dish,25
+Sweet Potato Fries,dinner,side_dish,40
+Roasted Chickpeas,dinner,side_dish,35
+Charred Broccolini,dinner,side_dish,15
+Mexican Street Corn Salad,dinner,side_dish,15
+Bok Choy with Garlic,dinner,side_dish,10
+Cherry Pineapple Smoothie with Oat Milk,breakfast,beverage,10
+Kiwi Cherry Smoothie with Oat Milk,snack,beverage,5
+Pineapple Banana Smoothie with Apple Juice,snack,beverage,10
+Cherry Mango Smoothie with Yogurt,breakfast,beverage,5
+Blueberry Raspberry Smoothie with Orange Juice,breakfast,beverage,10
+Peach Raspberry Smoothie with Milk,breakfast,beverage,5
+Banana Blueberry Smoothie with Orange Juice,snack,beverage,5
+Raspberry Peach Smoothie with Oat Milk,snack,beverage,10
+Raspberry Mango Smoothie with Almond Milk,breakfast,beverage,10
+Mango Blueberry Smoothie with Soy Milk,breakfast,beverage,10
+Banana Cherry Smoothie with Oat Milk,snack,beverage,10
+Blueberry Pineapple Smoothie with Coconut Milk,breakfast,beverage,10
+Pineapple Blueberry Smoothie with Yogurt,snack,beverage,5
+Mixed Berry Cherry Smoothie with Almond Milk,snack,beverage,5
+Mango Mixed Berry Smoothie with Milk,snack,beverage,5
+Strawberry Mixed Berry Smoothie with Yogurt,breakfast,beverage,5
+Blueberry Pineapple Smoothie with Yogurt,breakfast,beverage,10
+Peach Blueberry Smoothie with Milk,snack,beverage,10
+Mixed Berry Peach Smoothie with Milk,snack,beverage,5
+Mixed Berry Raspberry Smoothie with Orange Juice,breakfast,beverage,5
+Mango Banana Smoothie with Yogurt,snack,beverage,5
+Banana Mango Smoothie with Almond Milk,breakfast,beverage,10
+Peach Cherry Smoothie with Almond Milk,breakfast,beverage,10
+Peach Kiwi Smoothie with Milk,breakfast,beverage,10
+Cherry Mango Smoothie with Orange Juice,breakfast,beverage,5
+Banana Raspberry Smoothie with Milk,breakfast,beverage,10
+Pineapple Banana Smoothie with Almond Milk,breakfast,beverage,5
+Blueberry Raspberry Smoothie with Coconut Milk,breakfast,beverage,5
+Peach Cherry Smoothie with Apple Juice,snack,beverage,5
+Peach Strawberry Smoothie with Milk,breakfast,beverage,10
+Mixed Berry Pineapple Smoothie with Soy Milk,snack,beverage,10
+Mixed Berry Banana Smoothie with Soy Milk,snack,beverage,5
+Cherry Raspberry Smoothie with Soy Milk,snack,beverage,10
+Strawberry Pineapple Smoothie with Apple Juice,breakfast,beverage,10
+Banana Cherry Smoothie with Soy Milk,snack,beverage,5
+Blueberry Mango Smoothie with Coconut Milk,snack,beverage,10
+Mango Raspberry Smoothie with Milk,breakfast,beverage,5
+Cherry Peach Smoothie with Apple Juice,snack,beverage,10
+Mango Peach Smoothie with Milk,breakfast,beverage,10
+Peach Strawberry Smoothie with Yogurt,breakfast,beverage,10
+Cherry Kiwi Smoothie with Yogurt,snack,beverage,5
+Mango Cherry Smoothie with Oat Milk,snack,beverage,10
+Strawberry Blueberry Smoothie with Milk,breakfast,beverage,10
+Blueberry Peach Smoothie with Yogurt,snack,beverage,5
+Mango Kiwi Smoothie with Coconut Milk,breakfast,beverage,5
+Mixed Berry Strawberry Smoothie with Soy Milk,breakfast,beverage,10
+Raspberry Strawberry Smoothie with Apple Juice,breakfast,beverage,5
+Blueberry Banana Smoothie with Almond Milk,snack,beverage,5
+Peach Banana Smoothie with Orange Juice,snack,beverage,10
+Banana Mixed Berry Smoothie with Orange Juice,snack,beverage,10
+Mango Peach Smoothie with Coconut Milk,breakfast,beverage,5
+Pineapple Mixed Berry Smoothie with Oat Milk,snack,beverage,10
+Peach Blueberry Smoothie with Yogurt,snack,beverage,10
+Cherry Pineapple Smoothie with Yogurt,breakfast,beverage,5
+Pineapple Banana Smoothie with Oat Milk,snack,beverage,5
+Mixed Berry Banana Smoothie with Milk,breakfast,beverage,5
+Mixed Berry Peach Smoothie with Yogurt,snack,beverage,10
+Strawberry Banana Smoothie with Soy Milk,breakfast,beverage,10
+Strawberry Mixed Berry Smoothie with Orange Juice,breakfast,beverage,5
+Raspberry Mango Smoothie with Soy Milk,snack,beverage,5
+Mixed Berry Kiwi Smoothie with Yogurt,snack,beverage,5
+Raspberry Mixed Berry Smoothie with Milk,snack,beverage,10
+Banana Strawberry Smoothie with Coconut Milk,snack,beverage,5
+Banana Mango Smoothie with Yogurt,snack,beverage,10
+Raspberry Peach Smoothie with Milk,breakfast,beverage,10
+Banana Peach Smoothie with Almond Milk,breakfast,beverage,10
+Raspberry Cherry Smoothie with Coconut Milk,breakfast,beverage,5
+Raspberry Cherry Smoothie with Yogurt,snack,beverage,10
+Pineapple Mixed Berry Smoothie with Coconut Milk,breakfast,beverage,10
+Pineapple Strawberry Smoothie with Yogurt,breakfast,beverage,5
+Pineapple Mixed Berry Smoothie with Milk,snack,beverage,10
+Pineapple Kiwi Smoothie with Apple Juice,snack,beverage,5
+Blueberry Raspberry Smoothie with Yogurt,breakfast,beverage,5
+Pineapple Mango Smoothie with Coconut Milk,breakfast,beverage,5
+Hot Chocolate,snack,beverage,10
+Chai Latte,breakfast,beverage,15
+Matcha Latte,breakfast,beverage,5
+Vanilla Latte,breakfast,beverage,5
+Mocha,breakfast,beverage,5
+Iced Coffee,breakfast,beverage,5
+Almond Milk Latte,breakfast,beverage,5
+Golden Milk,snack,beverage,10
+Mango Lassi,snack,beverage,5
+Strawberry Lassi,snack,beverage,5
+Horchata,snack,beverage,15
+Watermelon Lime Cooler,snack,beverage,10
+Pineapple Mint Juice,snack,beverage,5
+Green Tea with Honey,breakfast,beverage,5
+Iced Peach Tea,snack,beverage,15
+Iced Black Tea,snack,beverage,15
+Hot Apple Cider,snack,beverage,25
+Banana Milkshake,dessert,beverage,5
+Chocolate Milkshake,dessert,beverage,5
+Strawberry Milkshake,dessert,beverage,5
+Peanut Butter Banana Shake,dessert,beverage,5
+Green Detox Smoothie,breakfast,beverage,5
+Pomegranate Orange Juice,breakfast,beverage,5
+Cranberry Ginger Fizz,snack,beverage,10
+Cold Brew Coffee,breakfast,beverage,10
+Hazelnut Hot Chocolate,snack,beverage,10
+Kefir Berry Drink,breakfast,beverage,5
+Soy Milk Banana Smoothie,breakfast,beverage,5
+Cashew Milk Date Shake,snack,beverage,5
+Mojito,dinner,alcohol,5
+Daiquiri,dinner,alcohol,5
+Margarita,dinner,alcohol,5
+Whiskey Sour,dinner,alcohol,5
+Bourbon Smash,dinner,alcohol,5
+Tom Collins,dinner,alcohol,5
+Gin Fizz,dinner,alcohol,5
+Vodka Cranberry,dinner,alcohol,5
+Screwdriver,dinner,alcohol,5
+Greyhound,dinner,alcohol,5
+Sea Breeze,dinner,alcohol,5
+Cosmopolitan Style Cocktail,dinner,alcohol,5
+Paloma,dinner,alcohol,5
+Tequila Sunrise,dinner,alcohol,5
+Pina Colada,dinner,alcohol,5
+Rum Punch,dinner,alcohol,5
+Red Sangria,dinner,alcohol,15
+White Sangria,dinner,alcohol,15
+Mulled Wine,dinner,alcohol,25
+Hot Toddy,dinner,alcohol,5
+Spiked Hot Chocolate,dinner,alcohol,10
+Irish Coffee,dinner,alcohol,5
+Espresso Martini Style Cocktail,dinner,alcohol,5
+Wine Spritzer,dinner,alcohol,5
+Peach Bellini Style Cocktail,dinner,alcohol,5
+Michelada,dinner,alcohol,5
+Beer Shandy,dinner,alcohol,5
+Sake Cucumber Cocktail,dinner,alcohol,5
+Brandy Alexander Style Cocktail,dinner,alcohol,5
+Sherry and Orange,dinner,alcohol,5
+Vodka Lemonade Style Cocktail,dinner,alcohol,5
+Maple Bourbon Sour,dinner,alcohol,5
+Honey Whiskey Lemon,dinner,alcohol,5
+Cranberry Gin Cocktail,dinner,alcohol,5
+Rum and Ginger,dinner,alcohol,5
+Tequila and Pineapple,dinner,alcohol,5
+Grapefruit Gin,dinner,alcohol,5
+Pomegranate Vodka,dinner,alcohol,5
+Apple Cider Bourbon,dinner,alcohol,5
+Spiked Apple Cider,dinner,alcohol,20
+Strawberry Mojito,dinner,alcohol,5
+Strawberry Margarita,dinner,alcohol,5
+Strawberry Daiquiri,dinner,alcohol,5
+Strawberry Vodka Lemonade,dinner,alcohol,5
+Strawberry Gin Smash,dinner,alcohol,5
+Mango Mojito,dinner,alcohol,5
+Mango Margarita,dinner,alcohol,5
+Mango Daiquiri,dinner,alcohol,5
+Mango Vodka Lemonade,dinner,alcohol,5
+Mango Gin Smash,dinner,alcohol,5
+Pineapple Mojito,dinner,alcohol,5
+Pineapple Margarita,dinner,alcohol,5
+Pineapple Daiquiri,dinner,alcohol,5
+Pineapple Vodka Lemonade,dinner,alcohol,5
+Pineapple Gin Smash,dinner,alcohol,5
+Watermelon Mojito,dinner,alcohol,5
+Watermelon Margarita,dinner,alcohol,5
+Watermelon Daiquiri,dinner,alcohol,5
+Watermelon Vodka Lemonade,dinner,alcohol,5
+Watermelon Gin Smash,dinner,alcohol,5
+Blueberry Mojito,dinner,alcohol,5
+Blueberry Margarita,dinner,alcohol,5
+Blueberry Daiquiri,dinner,alcohol,5
+Blueberry Vodka Lemonade,dinner,alcohol,5
+Blueberry Gin Smash,dinner,alcohol,5
+Peach Mojito,dinner,alcohol,5
+Peach Margarita,dinner,alcohol,5
+Peach Daiquiri,dinner,alcohol,5
+Peach Vodka Lemonade,dinner,alcohol,5
+Peach Gin Smash,dinner,alcohol,5
+Raspberry Mojito,dinner,alcohol,5
+Raspberry Margarita,dinner,alcohol,5
+Raspberry Daiquiri,dinner,alcohol,5
+Raspberry Vodka Lemonade,dinner,alcohol,5
+Raspberry Gin Smash,dinner,alcohol,5
+Blackberry Mojito,dinner,alcohol,5
+Blackberry Margarita,dinner,alcohol,5
+Blackberry Daiquiri,dinner,alcohol,5
+Blackberry Vodka Lemonade,dinner,alcohol,5
+Blackberry Gin Smash,dinner,alcohol,5
+Apple Red Wine Sangria,dinner,alcohol,15
+Orange Red Wine Sangria,dinner,alcohol,15
+Peach Red Wine Sangria,dinner,alcohol,15
+Pear Red Wine Sangria,dinner,alcohol,15
+Cherry Red Wine Sangria,dinner,alcohol,15
+Chocolate Chip Cookies,dessert,other,30
+Oatmeal Raisin Cookies,dessert,other,25
+Peanut Butter Cookies,dessert,other,25
+Sugar Cookies,dessert,other,20
+Almond Cookies,dessert,other,25
+Ginger Molasses Cookies,dessert,other,30
+Snickerdoodle Cookies,dessert,other,20
+Double Chocolate Cookies,dessert,other,20
+Shortbread Cookies,dessert,other,20
+Lemon Cookies,dessert,other,25
+Cranberry Oatmeal Cookies,dessert,other,25
+Coconut Cookies,dessert,other,25
+Chocolate Cake,dessert,other,45
+Vanilla Cake,dessert,other,40
+Carrot Cake,dessert,other,40
+Lemon Cake,dessert,other,55
+Banana Cake,dessert,other,40
+Apple Cake,dessert,other,45
+Pound Cake,dessert,other,60
+Pumpkin Cake,dessert,other,60
+Coffee Cake,dessert,other,40
+Almond Cake,dessert,other,45
+Orange Olive Oil Cake,dessert,other,60
+Red Velvet Cake,dessert,other,50
+Classic Cheesecake,dessert,other,90
+Strawberry Cheesecake,dessert,other,95
+Flourless Chocolate Cake,dessert,other,45
+Apple Pie,dessert,other,75
+Pumpkin Pie,dessert,other,90
+Pecan Pie,dessert,other,80
+Cherry Pie,dessert,other,85
+Blueberry Pie,dessert,other,85
+Peach Pie,dessert,other,90
+Key Lime Pie,dessert,other,90
+Lemon Meringue Pie,dessert,other,80
+Strawberry Rhubarb Pie,dessert,other,60
+Banana Cream Pie,dessert,other,90
+Sweet Potato Pie,dessert,other,80
+Chocolate Cream Pie,dessert,other,60
+Apple Crisp,dessert,other,45
+Peach Crisp,dessert,other,45
+Blueberry Crisp,dessert,other,50
+Pear Crisp,dessert,other,50
+Plum Crisp,dessert,other,60
+Cherry Crisp,dessert,other,60
+Rhubarb Crisp,dessert,other,55
+Blackberry Crisp,dessert,other,60
+Rice Pudding,dessert,other,45
+Chocolate Pudding,dessert,other,20
+Bread Pudding,dessert,other,60
+Vanilla Panna Cotta,dessert,other,30
+Creme Brulee,dessert,other,60
+Flan,dessert,other,70
+Chocolate Mousse,dessert,other,25
+Tapioca Pudding,dessert,other,30
+Banana Pudding,dessert,other,40
+Mango Sorbet,dessert,other,10
+Raspberry Sorbet,dessert,other,15
+Lemon Sorbet,dessert,other,20
+Strawberry Frozen Yogurt,dessert,other,10
+Brownies,dessert,other,40
+Blondies,dessert,other,35
+Lemon Bars,dessert,other,55
+Granola Bars,dessert,other,40
+Peanut Butter Bars,dessert,other,20
+Date Bars,dessert,other,50
+Energy Bites,dessert,other,15
+Dark Chocolate Almond Bark,dessert,other,20
+Chocolate Truffles,dessert,other,30
+Baked Apples,dessert,other,45
+Wine Poached Pears,dessert,other,45
+Grilled Peaches with Honey,dessert,other,15
+Stuffed Dates,dessert,other,10
+Banana Oat Bake,dessert,other,40
+Berry Cobbler,dessert,other,55
+Peach Cobbler,dessert,other,55
+Churros,dessert,other,35
+Cinnamon Rolls,dessert,other,120
+Baklava,dessert,other,75
+Apple Turnovers,dessert,other,40
+Chocolate Dipped Strawberries,dessert,other,20
+Tiramisu Style Dessert,dessert,other,30
+Peanut Butter Cookies Bars,dessert,other,30
+Oatmeal Cream Pie Bars,dessert,other,40
+Coconut Macaroons,dessert,other,30
+Pistachio Ice Cream Sundae,dessert,other,5
+Cheese Omelet,breakfast,other,15
+Cheese Frittata,breakfast,other,35
+Ham and Cheese Omelet,breakfast,other,15
+Ham and Cheese Frittata,breakfast,other,35
+Mushroom and Spinach Omelet,breakfast,other,10
+Mushroom and Spinach Frittata,breakfast,other,25
+Bacon Omelet,breakfast,other,15
+Bacon Frittata,breakfast,other,35
+Western Omelet,breakfast,other,15
+Western Frittata,breakfast,other,30
+Feta and Tomato Omelet,breakfast,other,15
+Feta and Tomato Frittata,breakfast,other,30
+Veggie Omelet,breakfast,other,15
+Veggie Frittata,breakfast,other,25
+Smoked Salmon Omelet,breakfast,other,10
+Smoked Salmon Frittata,breakfast,other,35
+Sausage Omelet,breakfast,other,15
+Sausage Frittata,breakfast,other,25
+Avocado Omelet,breakfast,other,10
+Avocado Frittata,breakfast,other,35
+Soft Scrambled Eggs,breakfast,other,10
+Cheddar Chive Scrambled Eggs,breakfast,other,10
+Tomato Scrambled Eggs,breakfast,other,10
+Goat Cheese and Herb Scrambled Eggs,breakfast,other,5
+Spinach and Feta Scrambled Eggs,breakfast,other,5
+Smoked Salmon Scrambled Eggs,breakfast,other,10
+Shakshuka,breakfast,other,30
+Corned Beef Hash,breakfast,other,35
+Sausage Potato Hash,breakfast,other,35
+Sweet Potato Hash,breakfast,other,35
+Eggs Benedict,breakfast,other,30
+Baked Eggs in Tomato Sauce,breakfast,other,25
+Huevos Rancheros,breakfast,other,25
+Migas,breakfast,other,20
+Spanish Tortilla,breakfast,other,40
+Quiche Lorraine,breakfast,other,60
+Spinach Quiche,breakfast,other,60
+Granola,breakfast,other,40
+Peanut Butter Overnight Oats,breakfast,other,5
+Berry Overnight Oats,breakfast,other,5
+Apple Cinnamon Overnight Oats,breakfast,other,5
+Mango Coconut Overnight Oats,breakfast,other,5
+Banana Walnut Oatmeal,breakfast,other,10
+Brown Sugar Oatmeal,breakfast,other,10
+Pumpkin Oatmeal,breakfast,other,10
+Steel Cut Oats with Berries,breakfast,other,25
+Yogurt Parfait,breakfast,other,5
+Tropical Yogurt Parfait,breakfast,other,5
+Chia Pudding,breakfast,other,5
+Breakfast Quesadilla,breakfast,other,15
+Breakfast Tacos,breakfast,other,20
+Bagel with Lox,breakfast,other,10
+Chicken Tacos,dinner,other,20
+Chicken Quesadillas,dinner,other,15
+Chicken Burritos,dinner,other,35
+Chicken Enchiladas,dinner,other,55
+Ground Beef Tacos,dinner,other,20
+Ground Beef Quesadillas,dinner,other,15
+Ground Beef Burritos,dinner,other,30
+Ground Beef Enchiladas,dinner,other,45
+Carne Asada Tacos,dinner,other,25
+Carne Asada Quesadillas,dinner,other,20
+Carne Asada Burritos,dinner,other,30
+Carne Asada Enchiladas,dinner,other,45
+Pork Carnitas Tacos,dinner,other,25
+Pork Carnitas Quesadillas,dinner,other,20
+Pork Carnitas Burritos,dinner,other,30
+Pork Carnitas Enchiladas,dinner,other,55
+Shrimp Tacos,dinner,other,40
+Shrimp Quesadillas,dinner,other,15
+Shrimp Burritos,dinner,other,25
+Shrimp Enchiladas,dinner,other,55
+Fish Tacos,dinner,other,30
+Fish Quesadillas,dinner,other,15
+Fish Burritos,dinner,other,40
+Fish Enchiladas,dinner,other,45
+Black Bean Tacos,dinner,other,30
+Black Bean Quesadillas,dinner,other,25
+Black Bean Burritos,dinner,other,40
+Black Bean Enchiladas,dinner,other,45
+Potato and Chorizo Tacos,dinner,other,30
+Potato and Chorizo Quesadillas,dinner,other,25
+Potato and Chorizo Burritos,dinner,other,25
+Potato and Chorizo Enchiladas,dinner,other,45
+Mushroom Tacos,dinner,other,40
+Mushroom Quesadillas,dinner,other,20
+Mushroom Burritos,dinner,other,25
+Mushroom Enchiladas,dinner,other,55
+Chickpea Tacos,dinner,other,35
+Chickpea Quesadillas,dinner,other,15
+Chickpea Burritos,dinner,other,40
+Chickpea Enchiladas,dinner,other,45
+Tofu Tacos,dinner,other,30
+Tofu Quesadillas,dinner,other,20
+Tofu Burritos,dinner,other,40
+Tofu Enchiladas,dinner,other,40
+Sweet Potato Tacos,dinner,other,25
+Sweet Potato Quesadillas,dinner,other,25
+Sweet Potato Burritos,dinner,other,40
+Sweet Potato Enchiladas,dinner,other,45
+Beef Meatballs,dinner,other,35
+Turkey Meatballs,dinner,other,35
+Chicken Meatballs,dinner,other,30
+Classic Meatloaf,dinner,other,80
+Turkey Meatloaf,dinner,other,70
+Fish and Chips,dinner,other,50
+Fried Chicken,dinner,other,60
+Chicken Pot Pie,dinner,other,75
+Beef Wellington Style Roll,dinner,other,90
+Chicken Tikka Masala,dinner,other,50
+Butter Chicken,dinner,other,50
+Chana Masala,dinner,other,40
+Palak Paneer,dinner,other,35
+Red Lentil Dal,dinner,other,35
+Thai Green Curry,dinner,other,35
+Thai Red Curry with Tofu,dinner,other,30
+Pad Thai,dinner,other,30
+Pork Dumplings,dinner,other,45
+Vegetable Spring Rolls,dinner,other,40
+Miso Glazed Salmon,dinner,other,25
+Teriyaki Salmon,dinner,other,25
+Shrimp Scampi Skewers,dinner,other,20
+Coconut Shrimp,dinner,other,30
+Crab Cakes,dinner,other,30
+Lobster Bisque Style Dinner,dinner,other,50
+Seafood Paella,dinner,other,60
+Jambalaya,dinner,other,55
+Chili con Carne,dinner,other,75
+White Chicken Chili,dinner,other,50
+Vegetarian Chili,dinner,other,50
+Stuffed Bell Peppers,dinner,other,60
+Stuffed Mushrooms,dinner,other,30
+Falafel,dinner,other,40
+Veggie Burger Patties,dinner,other,30
+Potato Pancakes,dinner,other,30
+Corn Fritters,dinner,other,25
+Zucchini Fritters,dinner,other,25
+Mac and Cheese Bites,dinner,other,40
+Egg Rolls,dinner,other,40
+Stuffed Cabbage Rolls,dinner,other,80
+Chicken Souvlaki,dinner,other,35
+Lamb Kofta,dinner,other,30
+Beef Stroganoff,dinner,other,40
+Chicken Marsala,dinner,other,40
+Chicken Piccata,dinner,other,30
+Pork Schnitzel,dinner,other,30
+Bratwurst with Onions,dinner,other,35
+Pork Pot Roast,dinner,other,180
+Beef Pot Roast,dinner,other,200
+Osso Buco,dinner,other,150
+Coq au Vin Style Chicken,dinner,other,90
+Beef Bourguignon,dinner,other,180
+Honey Garlic Chicken Thighs,dinner,other,40
+Sheet Pan Sausage and Vegetables,dinner,other,40
+Sheet Pan Chicken and Vegetables,dinner,other,45
+Baked Salmon with Asparagus,dinner,other,25
+Baked Cod with Tomatoes,dinner,other,25
+Tuna Steaks with Sesame,dinner,other,15
+Trout with Almonds,dinner,other,25
+Oysters Rockefeller Style,dinner,other,30
+Steamed Mussels in White Wine,dinner,other,20
+Garlic Butter Scallops,dinner,other,15
+Ceviche,dinner,other,30
+Sushi Rolls with Salmon,dinner,other,45
+Vegetable Sushi Rolls,dinner,other,40
+Miso Ramen,dinner,other,30
+Classic Popcorn,snack,other,10
+Parmesan Popcorn,snack,other,10
+Cinnamon Sugar Popcorn,snack,other,10
+Trail Mix,snack,other,5
+Roasted Almonds,snack,other,20
+Spiced Pecans,snack,other,25
+Honey Roasted Cashews,snack,other,20
+Roasted Pumpkin Seeds,snack,other,25
+Apple Slices with Peanut Butter,snack,other,5
+Celery with Cream Cheese,snack,other,5
+Caprese Skewers,snack,other,10
+Cucumber Bites with Hummus,snack,other,10
+Deviled Eggs,snack,other,25
+Cheese and Cracker Plate,snack,other,5
+Bruschetta,snack,other,20
+Pigs in a Blanket,snack,other,30
+Baked Chicken Wings,snack,other,55
+Buffalo Chicken Wings,snack,other,55
+Soft Pretzel Bites,snack,other,60
+Edamame with Sea Salt,snack,other,10
+Guacamole Stuffed Eggs,snack,other,25
+Prosciutto Wrapped Melon,snack,other,10
+Smoked Salmon Cucumber Bites,snack,other,10
+Stuffed Jalapenos,snack,other,30
+Mozzarella Sticks,snack,other,30
+Onion Rings,snack,other,30
+Kale Chips,snack,other,20
+Baked Apple Chips,snack,other,120
+Cheese Quesadilla Wedges,snack,other,15
+Nachos,snack,other,20
+Loaded Potato Skins,snack,other,60

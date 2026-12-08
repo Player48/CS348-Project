@@ -1,0 +1,112 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Recipe</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+</head>
+
+<body class="login-body">
+    <h1 class="login-title">Add Recipe</h1>
+
+    <form method="post" class="login-card create-card">
+        {% csrf_token %}
+
+        {% if error %}
+        <p class="login-error">{{ error }}</p>
+        {% endif %}
+
+        <div class="input-row">
+            <input type="text" name="name" id="id_name" placeholder="Recipe name" aria-label="Recipe name" required>
+        </div>
+
+        <div class="input-row">
+            <select name="meal_type" id="id_meal_type" aria-label="Meal type" required>
+                <option value="" disabled selected>Meal type</option>
+                {% for value, label in meal_types %}
+                <option value="{{ value }}">{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row">
+            <select name="recipe_type" id="id_recipe_type" aria-label="Recipe type" required>
+                <option value="" disabled selected>Recipe type</option>
+                {% for value, label in recipe_types %}
+                <option value="{{ value }}">{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row">
+            <input type="number" name="cook_time" id="id_cook_time" min="1" placeholder="Cook time (minutes)" aria-label="Cook time in minutes" required>
+        </div>
+
+        <div class="input-row ingredient-row">
+            <select name="ingredients" id="id_ingredients" multiple placeholder="Search ingredients..." aria-label="Ingredients">
+                {% for food in foods %}
+                <option value="{{ food.id }}">{{ food.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+                <div id="amount-rows"></div>
+
+        <button type="submit" class="login-button">CREATE RECIPE</button>
+    </form>
+
+    <a href="{% url 'home' %}" class="register-button">BACK TO RECIPES</a>
+
+    {{ units|json_script:"unit-data" }}
+
+    <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+    <script>
+        const units = JSON.parse(document.getElementById('unit-data').textContent);
+        const rows = document.getElementById('amount-rows');
+
+        new TomSelect('#id_ingredients', {
+            plugins: ['remove_button'],
+            maxOptions: null,
+            onItemAdd: function (value) {
+                this.setTextboxValue('');
+                this.refreshOptions();
+
+                const row = document.createElement('div');
+                row.className = 'input-row';
+                row.id = 'amount-' + value;
+
+                const amount = document.createElement('input');
+                amount.type = 'number';
+                amount.name = 'amount_' + value;
+                amount.min = '0.01';
+                amount.step = 'any';
+                amount.required = true;
+                amount.placeholder = this.options[value].text + ' amount';
+
+                const unit = document.createElement('select');
+                unit.name = 'unit_' + value;
+                unit.required = true;
+                units.forEach(function (u) {
+                    const opt = document.createElement('option');
+                    opt.value = u[0];
+                    opt.textContent = u[1];
+                    unit.appendChild(opt);
+                });
+
+                row.appendChild(amount);
+                row.appendChild(unit);
+                rows.appendChild(row);
+            },
+            onItemRemove: function (value) {
+                const row = document.getElementById('amount-' + value);
+                if (row) row.remove();
+            }
+        });
+    </script>
+</body>
+
+</html>

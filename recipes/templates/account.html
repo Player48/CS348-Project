@@ -1,0 +1,200 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <style>
+        .account-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .account-row form {
+            margin: 0;
+        }
+
+        .small-button {
+            display: inline-block;
+            padding: 8px 14px;
+            border: none;
+            background-color: #FF9900;
+            color: #003366;
+            font-family: inherit;
+            font-weight: bold;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .small-button:hover {
+            background-color: #e68a00;
+        }
+
+        .danger-button {
+            background-color: transparent;
+            color: #FFB84D;
+            border: 1px solid #FFB84D;
+        }
+
+        .danger-button:hover {
+            background-color: #FFB84D;
+            color: #003366;
+        }
+
+        .section-title {
+            font-family: "Trebuchet MS", Verdana, sans-serif;
+            font-weight: normal;
+            font-size: 18px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #CCE0FF;
+            margin: 8px 0 0 0;
+        }
+
+        .recipe-link {
+            color: #FFFFFF;
+            text-decoration: none;
+        }
+
+        .recipe-link:hover {
+            color: #FF9900;
+            text-decoration: underline;
+        }
+
+        .edit-form {
+            display: none;
+            max-width: 360px;
+            margin-top: 12px;
+        }
+
+        .edit-form.open {
+            display: block;
+        }
+
+        .edit-form .allergy-group {
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+
+<body class="home-body">
+    <header class="home-top">
+        <h1 class="login-title">My Account</h1>
+        <div class="home-actions">
+            <a href="{% url 'home' %}" class="register-button">BACK TO RECIPES</a>
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button type="submit" class="register-button">LOG OUT</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="recipe-list">
+        <article class="recipe-card">
+            {% if error %}
+            <p class="login-error">{{ error }}</p>
+            {% endif %}
+
+            <div id="profile-view">
+                <h2>{{ request.user.username }}</h2>
+                <p class="recipe-meta">Location: {{ location|default:"Not set" }}</p>
+                <p class="recipe-meta">Allergies: {% for a in allergies %}{{ a }}{% if not forloop.last %}, {% endif %}{% empty %}None{% endfor %}</p>
+
+                <div class="account-row">
+                    <button type="button" class="small-button" id="edit-profile-btn">EDIT PROFILE</button>
+                    <form method="post" action="{% url 'account' %}" onsubmit="return confirm('Delete your account and all of your recipes? This cannot be undone.');">
+                        {% csrf_token %}
+                        <input type="hidden" name="action" value="delete_account">
+                        <button type="submit" class="small-button danger-button">DELETE ACCOUNT</button>
+                    </form>
+                </div>
+            </div>
+
+            <form method="post" action="{% url 'account' %}" class="edit-form{% if error %} open{% endif %}" id="profile-form">
+                {% csrf_token %}
+                <input type="hidden" name="action" value="edit_profile">
+
+                <div class="input-row">
+                    <input type="text" name="username" value="{{ request.user.username }}" placeholder="Username" aria-label="Username" required>
+                </div>
+
+                <div class="input-row">
+                    <select name="location" aria-label="Location" required>
+                        {% for country in countries %}
+                        <option value="{{ country }}" {% if country == location %}selected{% endif %}>{{ country }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <fieldset class="allergy-group">
+                    <legend>Allergies (optional)</legend>
+                    {% for value, label in food_types %}
+                    <label class="allergy-option">
+                        <input type="checkbox" name="allergies" value="{{ value }}" {% if value in selected_allergies %}checked{% endif %}>
+                        {{ label }}
+                    </label>
+                    {% endfor %}
+                </fieldset>
+
+                <div class="account-row">
+                    <button type="submit" class="small-button">SAVE</button>
+                    <button type="button" class="small-button danger-button" id="cancel-profile-btn">CANCEL</button>
+                </div>
+            </form>
+        </article>
+
+        <h2 class="section-title">My Recipes</h2>
+
+        {% for recipe in recipes %}
+        <article class="recipe-card">
+            <h2><a href="{% url 'recipe_detail' recipe.id %}" class="recipe-link">{{ recipe.name }}</a></h2>
+            <p class="recipe-meta">{{ recipe.get_meal_type_display }} · {{ recipe.get_recipe_type_display }} · {{ recipe.cook_time }} min</p>
+            <p class="recipe-creator">By {{ recipe.creator.username|default:"a deleted user" }}</p>
+
+            <div class="account-row">
+                <a href="{% url 'edit_recipe' recipe.id %}" class="small-button">EDIT</a>
+                <form method="post" action="{% url 'account' %}" onsubmit="return confirm('Delete this recipe?');">
+                    {% csrf_token %}
+                    <input type="hidden" name="action" value="delete_recipe">
+                    <input type="hidden" name="recipe_id" value="{{ recipe.id }}">
+                    <button type="submit" class="small-button danger-button">DELETE</button>
+                </form>
+            </div>
+        </article>
+        {% empty %}
+        <p class="recipe-empty">You haven't created any recipes yet.</p>
+        {% endfor %}
+
+        <a href="{% url 'create' %}" class="register-button">ADD RECIPE</a>
+    </main>
+
+    <script>
+        const profileView = document.getElementById('profile-view');
+        const profileForm = document.getElementById('profile-form');
+
+        function showProfileForm(show) {
+            profileForm.classList.toggle('open', show);
+            profileView.style.display = show ? 'none' : '';
+        }
+
+        document.getElementById('edit-profile-btn').addEventListener('click', function () {
+            showProfileForm(true);
+        });
+        document.getElementById('cancel-profile-btn').addEventListener('click', function () {
+            showProfileForm(false);
+        });
+
+        if (profileForm.classList.contains('open')) {
+            showProfileForm(true);
+        }
+    </script>
+</body>
+
+</html>

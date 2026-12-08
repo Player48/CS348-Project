@@ -1,0 +1,37 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ recipe.name }}</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body class="home-body">
+    <header class="home-top">
+        <h1 class="login-title">{{ recipe.name }}</h1>
+        <div class="home-actions">
+            <a href="{% url 'home' %}" class="register-button">BACK TO RECIPES</a>
+        </div>
+    </header>
+
+    <main class="recipe-list">
+        <article class="recipe-card">
+            <p class="recipe-meta">{{ recipe.get_meal_type_display }} · {{ recipe.get_recipe_type_display }} · {{ recipe.cook_time }} min</p>
+            <p class="recipe-creator">By {{ recipe.creator.username|default:"The Homecook Community" }}</p>
+        </article>
+
+        <article class="recipe-card">
+            <h2>Ingredients</h2>
+            {% for ing in ingredients %}
+            <p class="recipe-meta">{{ ing.amount|stringformat:"g" }} {{ ing.unit }} {{ ing.name }}</p>
+            {% empty %}
+            <p class="recipe-meta">No ingredients listed.</p>
+            {% endfor %}
+        </article>
+    </main>
+</body>
+
+</html>

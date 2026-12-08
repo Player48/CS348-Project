@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body class="login-body">
+    <h1 class="login-title">Homecook Helper</h1>
+
+    <form method="post" class="login-card">
+        {% csrf_token %}
+
+        {% if form.errors %}
+        <p class="login-error">Wrong username or password.</p>
+        {% endif %}
+
+        <div class="input-row">
+            <span class="input-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-person-fill" viewBox="0 0 16 16">
+                    <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                </svg></span>
+            <input type="text" name="username" id="id_username" placeholder="Username" aria-label="Username" required>
+        </div>
+        <div class="input-row">
+            <span class="input-icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-lock-fill" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M8 0a4 4 0 0 1 4 4v2.05a2.5 2.5 0 0 1 2 2.45v5a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 2 13.5v-5a2.5 2.5 0 0 1 2-2.45V4a4 4 0 0 1 4-4m0 1a3 3 0 0 0-3 3v2h6V4a3 3 0 0 0-3-3" />
+                </svg></span>
+            <input type="password" name="password" id="id_password" placeholder="Password" aria-label="Password"
+                required>
+        </div>
+
+        <button type="submit" class="login-button">LOGIN</button>
+    </form>
+
+    <a href="{% url 'register' %}" class="register-button">REGISTER</a>
+</body>
+
+</html>

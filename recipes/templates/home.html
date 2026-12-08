@@ -1,0 +1,88 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/css/tom-select.css" rel="stylesheet">
+</head>
+
+<body class="home-body">
+    <header class="home-top">
+        <h1 class="login-title">Homecook Helper</h1>
+        <div class="home-actions">
+            <a href="{% url 'account' %}" class="register-button">ACCOUNT</a>
+        </div>
+    </header>
+
+    <form method="get" class="home-filters">
+        <div class="input-row ingredient-row">
+            <select name="ingredient" id="id_ingredient" multiple placeholder="Search ingredients..." aria-label="Ingredients">
+                {% for food in foods %}
+                <option value="{{ food.id }}" {% if food.id in selected_ingredients %}selected{% endif %}>{{ food.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row">
+            <select name="meal_type" aria-label="Meal type">
+                <option value="">Any meal type</option>
+                {% for value, label in meal_types %}
+                <option value="{{ value }}" {% if request.GET.meal_type == value %}selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row ingredient-row">
+            <select name="recipe_type" id="id_recipe_type" multiple placeholder="Search recipe types..." aria-label="Recipe types">
+                {% for value, label in recipe_types %}
+                <option value="{{ value }}" {% if value in selected_recipe_types %}selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="input-row">
+            <input type="number" name="max_cook_time" min="1" placeholder="Max cook time"
+                aria-label="Max cook time" value="{{ request.GET.max_cook_time }}">
+        </div>
+
+        <button type="submit" class="login-button">FILTER</button>
+        <a href="{% url 'home' %}" class="home-clear">Clear filters</a>
+    </form>
+
+    <main class="recipe-list">
+        {% for recipe in recipes %}
+        <article class="recipe-card">
+            <h2><a href="{% url 'recipe_detail' recipe.id %}" class="recipe-link">{{ recipe.name }}</a></h2>
+            <p class="recipe-meta">{{ recipe.get_meal_type_display }} · {{ recipe.get_recipe_type_display }} · {{ recipe.cook_time }} min</p>
+            <p class="recipe-creator">By {{ recipe.creator.username|default:"The Homecook Community" }}</p>
+        </article>
+        {% empty %}
+        <p class="recipe-empty">No recipes match these filters.</p>
+        {% endfor %}
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/tom-select@2.3.1/dist/js/tom-select.complete.min.js"></script>
+    <script>
+        new TomSelect('#id_ingredient', {
+            plugins: ['remove_button'],
+            maxOptions: null,
+            onItemAdd: function () {
+                this.setTextboxValue('');
+                this.refreshOptions(false);
+            }
+        });
+        new TomSelect('#id_recipe_type', {
+            plugins: ['remove_button'],
+            onItemAdd: function () {
+                this.setTextboxValue('');
+                this.refreshOptions(false);
+            }
+        });
+    </script>
+</body>
+
+</html>

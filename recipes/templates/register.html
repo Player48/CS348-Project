@@ -1,0 +1,72 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body class="login-body">
+    <h1 class="login-title">Create Account</h1>
+
+    <form method="post" class="login-card">
+        {% csrf_token %}
+
+        {% if error %}
+        <p class="login-error">{{ error }}</p>
+        {% endif %}
+
+        <div class="input-row">
+            <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                </svg>
+            </span>
+            <input type="text" name="username" id="id_username" placeholder="Username" aria-label="Username" required>
+        </div>
+
+        <div class="input-row">
+            <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path
+                        d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2m3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2" />
+                </svg>
+            </span>
+            <input type="password" name="password" id="id_password" placeholder="Password" aria-label="Password"
+                required>
+        </div>
+
+        <div class="input-row">
+            <span class="input-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6" />
+                </svg>
+            </span>
+            <select name="location" id="id_location" aria-label="Location" required>
+                <option value="" disabled selected>Location</option>
+                {% for country in countries %}
+                <option value="{{ country }}">{{ country }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <fieldset class="allergy-group">
+            <legend>Allergies (optional)</legend>
+            {% for value, label in food_types %}
+            <label class="allergy-option">
+                <input type="checkbox" name="allergies" value="{{ value }}">
+                {{ label }}
+            </label>
+            {% endfor %}
+        </fieldset>
+
+        <button type="submit" class="login-button">REGISTER</button>
+    </form>
+
+    <a href="{% url 'login' %}" class="register-button">BACK TO LOGIN</a>
+</body>
+
+</html>
