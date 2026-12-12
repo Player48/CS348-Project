@@ -1,0 +1,5 @@
+    The AI tools that were utilized on this project was the Claude Sonnet 5.5 Medium model, this model was used to assist in the creation of the various pages of the app
+  in regards to the html and frontend code as well as the creation of csv's used to preload the database with a large amount of food and recipe values with an associated
+  data loader for said csv's. The AI model also assisted in debugging in regards to specific Django related technical errors. All given code was read through and tested to
+  verify functionalities alongside comparing against documentation as well as stack overflow for technical issues. When any errors or inconsistancies were found necessary
+  corrections were made or information on the issue was sought out.
